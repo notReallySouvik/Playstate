@@ -245,9 +245,9 @@
     {
       "id": "steam-201870",
       "name": "Assassin's Creed® Revelations",
-      "status": "playing",
+      "status": "paused",
       "platform": "PC",
-      "hours": 0,
+      "hours": 10,
       "rating": "",
       "genre": "Action / Adventure",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/201870/library_600x900.jpg",
@@ -752,5 +752,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-12T21:04:20.818Z"
+  "updatedAt": "2026-12-12T21:04:56.014Z"
 }
