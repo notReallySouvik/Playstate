@@ -6,6 +6,34 @@
   },
   "games": [
     {
+      "id": "steam-15100",
+      "name": "Assassin's Creed™: Director's Cut Edition",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / Adventure",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/15100/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15100/9b3395c1e8d808897d7adf8f400a9efd5b63eecd/header.jpg?t=1789591653",
+      "notes": "",
+      "desc": "Assassin's Creed™ is the next-gen game developed by Ubisoft Montreal that redefines the action genre. While other games claim to be next-gen with impressive graphics and physics, Assassin's Creed merges technology, game design, theme and emotions into a world where you instigate chaos and become a vulnerable, yet powerful, agent of...",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "15100",
+      "steamStoreUrl": "https://store.steampowered.com/app/15100/",
+      "steamReviewLabel": "Very Positive",
+      "steamReviewCount": 25834,
+      "steamPositivePct": 80,
+      "metacriticScore": 79,
+      "igdbNormallyHours": 17,
+      "igdbHastilyHours": null,
+      "igdbCompletelyHours": 32,
+      "igdbSampleCount": 3,
+      "igdbSource": "IGDB"
+    },
+    {
       "id": "steam-48190",
       "name": "Assassin’s Creed® Brotherhood",
       "status": "completed",
@@ -464,5 +492,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-12T20:35:20.860Z"
+  "updatedAt": "2026-12-12T20:35:32.850Z"
 }
