@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-6880",
+      "name": "Just Cause",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/6880/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6880/header.jpg?t=1796387729",
+      "notes": "",
+      "desc": "Your world...Your rules!",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "6880",
+      "steamStoreUrl": "https://store.steampowered.com/app/6880/",
+      "steamReviewLabel": "Mixed",
+      "steamReviewCount": 5406,
+      "steamPositivePct": 66,
+      "metacriticScore": 75
+    },
+    {
       "id": "steam-201870",
       "name": "Assassin's Creed® Revelations",
       "status": "playing",
@@ -515,5 +538,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-12T21:00:28.688Z"
+  "updatedAt": "2026-12-12T21:00:44.760Z"
 }
