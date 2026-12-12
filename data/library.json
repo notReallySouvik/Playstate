@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-10150",
+      "name": "Prototype™",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / Adventure",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/10150/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10150/header.jpg?t=1655760765",
+      "notes": "",
+      "desc": "You are the Prototype, Alex Mercer, a man without memory armed with amazing shape-shifting abilities, hunting your way to the heart of the conspiracy which created you; making those responsible pay. Fast & Deadly Shape-Shifting Combat: Reconfigure your body to the situation at hand.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "10150",
+      "steamStoreUrl": "https://store.steampowered.com/app/10150/",
+      "steamReviewLabel": "Very Positive",
+      "steamReviewCount": 14576,
+      "steamPositivePct": 81,
+      "metacriticScore": 79
+    },
+    {
       "id": "steam-2322010",
       "name": "God of War Ragnarök",
       "status": "playing",
@@ -71,5 +94,5 @@
       "desc": ""
     }
   ],
-  "updatedAt": "2026-12-12T20:11:11.702Z"
+  "updatedAt": "2026-12-12T20:11:25.430Z"
 }
