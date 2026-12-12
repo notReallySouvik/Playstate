@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-1546990",
+      "name": "Grand Theft Auto: Vice City – The Definitive Edition",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / Adventure",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1546990/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1546990/header.jpg?t=1781138647",
+      "notes": "",
+      "desc": "Welcome to the 1980s. From the decade of big hair and pastel suits comes the story of one man's rise to the top of the criminal pile. Grand Theft Auto returns with Tommy Vercetti’s tale of betrayal and revenge in a neon-soaked tropical town full of excess and brimming with possibilities.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "1546990",
+      "steamStoreUrl": "https://store.steampowered.com/app/1546990/",
+      "steamReviewLabel": "Very Positive",
+      "steamReviewCount": 10599,
+      "steamPositivePct": 83,
+      "metacriticScore": null
+    },
+    {
       "id": "steam-1546970",
       "name": "Grand Theft Auto III – The Definitive Edition",
       "status": "completed",
@@ -26,7 +49,12 @@
       "steamReviewLabel": "Mixed",
       "steamReviewCount": 8734,
       "steamPositivePct": 66,
-      "metacriticScore": null
+      "metacriticScore": null,
+      "igdbNormallyHours": 17.5,
+      "igdbHastilyHours": 15,
+      "igdbCompletelyHours": 32,
+      "igdbSampleCount": 3,
+      "igdbSource": "IGDB"
     },
     {
       "id": "steam-3240220",
@@ -324,5 +352,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-12T20:26:38.835Z"
+  "updatedAt": "2026-12-12T20:26:40.745Z"
 }
