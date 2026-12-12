@@ -159,20 +159,7 @@
       "steamReviewCount": 14576,
       "steamPositivePct": 81,
       "metacriticScore": 79
-    },
-    {
-      "id": "steam-870780",
-      "name": "Control",
-      "status": "playing",
-      "steamAppId": "870780",
-      "steamStoreUrl": "https://store.steampowered.com/app/870780/",
-      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/870780/library_600x900.jpg",
-      "coverFallback": "https://cdn.akamai.steamstatic.com/steam/apps/870780/header.jpg",
-      "hours": 0,
-      "rating": "",
-      "notes": "",
-      "desc": ""
     }
   ],
-  "updatedAt": "2026-12-12T20:21:14.806Z"
+  "updatedAt": "2026-12-12T20:21:23.089Z"
 }
