@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-48190",
+      "name": "Assassin’s Creed® Brotherhood",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / Adventure",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/48190/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/48190/header.jpg?t=1794343868",
+      "notes": "",
+      "desc": "It’s time to join the Brotherhood.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "48190",
+      "steamStoreUrl": "https://store.steampowered.com/app/48190/",
+      "steamReviewLabel": "Very Positive",
+      "steamReviewCount": 27334,
+      "steamPositivePct": 88,
+      "metacriticScore": 88
+    },
+    {
       "id": "steam-33230",
       "name": "Assassin's Creed 2",
       "status": "completed",
@@ -441,5 +464,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-12T20:31:08.540Z"
+  "updatedAt": "2026-12-12T20:31:23.235Z"
 }
