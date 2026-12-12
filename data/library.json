@@ -79,20 +79,7 @@
       "rating": "",
       "notes": "",
       "desc": ""
-    },
-    {
-      "id": "steam-115320",
-      "name": "Prototype 2",
-      "status": "completed",
-      "steamAppId": "115320",
-      "steamStoreUrl": "https://store.steampowered.com/app/115320/",
-      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/115320/library_600x900.jpg",
-      "coverFallback": "https://cdn.akamai.steamstatic.com/steam/apps/115320/header.jpg",
-      "hours": 0,
-      "rating": "",
-      "notes": "",
-      "desc": ""
     }
   ],
-  "updatedAt": "2026-12-12T20:11:41.830Z"
+  "updatedAt": "2026-12-12T20:11:57.224Z"
 }
