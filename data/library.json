@@ -38,7 +38,7 @@
       "name": "Hitman: Codename 47",
       "status": "completed",
       "platform": "PC",
-      "hours": 0,
+      "hours": 30,
       "rating": "",
       "genre": "Action",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/6900/library_600x900.jpg",
@@ -752,5 +752,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-12T21:04:10.971Z"
+  "updatedAt": "2026-12-12T21:04:20.818Z"
 }
