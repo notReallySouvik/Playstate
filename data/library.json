@@ -58,19 +58,6 @@
       "desc": ""
     },
     {
-      "id": "steam-10150",
-      "name": "Prototype",
-      "status": "completed",
-      "steamAppId": "10150",
-      "steamStoreUrl": "https://store.steampowered.com/app/10150/",
-      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/10150/library_600x900.jpg",
-      "coverFallback": "https://cdn.akamai.steamstatic.com/steam/apps/10150/header.jpg",
-      "hours": 0,
-      "rating": "",
-      "notes": "",
-      "desc": ""
-    },
-    {
       "id": "steam-115320",
       "name": "Prototype 2",
       "status": "completed",
@@ -84,5 +71,5 @@
       "desc": ""
     }
   ],
-  "updatedAt": "2026-12-12T20:10:59.803Z"
+  "updatedAt": "2026-12-12T20:11:11.702Z"
 }
