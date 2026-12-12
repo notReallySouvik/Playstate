@@ -66,20 +66,7 @@
       "rating": "",
       "notes": "",
       "desc": ""
-    },
-    {
-      "id": "steam-2622380",
-      "name": "Elden Ring Nightreign",
-      "status": "completed",
-      "steamAppId": "2622380",
-      "steamStoreUrl": "https://store.steampowered.com/app/2622380/",
-      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2622380/library_600x900.jpg",
-      "coverFallback": "https://cdn.akamai.steamstatic.com/steam/apps/2622380/header.jpg",
-      "hours": 0,
-      "rating": "",
-      "notes": "",
-      "desc": ""
     }
   ],
-  "updatedAt": "2026-12-12T20:11:57.224Z"
+  "updatedAt": "2026-12-12T20:13:07.322Z"
 }
