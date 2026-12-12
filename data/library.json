@@ -6,6 +6,21 @@
   },
   "games": [
     {
+      "id": "g1797106628596",
+      "name": "Prototype 2",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 10,
+      "rating": 5,
+      "genre": "action-adventure",
+      "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiroeOD6tI3Nh7RtpF0b7DF3h7SYdbNx3vNnN1ujHb1WeCdWFKdStq5Rk6&s=10",
+      "notes": "Sgt. James Heller becomes infected with the virus and sets out for revenge against Alex Mercer, the protagonist of the first game, while clashing with military and corporate factions like Blackwatch and Gentek.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ]
+    },
+    {
       "id": "steam-2622380",
       "name": "ELDEN RING NIGHTREIGN",
       "status": "completed",
@@ -96,5 +111,5 @@
       "desc": ""
     }
   ],
-  "updatedAt": "2026-12-12T20:13:13.507Z"
+  "updatedAt": "2026-12-12T20:17:09.987Z"
 }
