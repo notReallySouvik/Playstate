@@ -1,9 +1,5 @@
 # PLAYSTATE
 
-**Player:** Anno Un  
-**Username:** @Asgardian476  
-**Tagline:** Rise above, Go Beyond.
-
 A dark, responsive gaming-library showcase with four shelves: Currently Playing, Next on List, Completed and On Hold.
 
 The starter library contains only the six requested titles:
