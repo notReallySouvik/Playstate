@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-3669870",
+      "name": "CONTROL Resonant",
+      "status": "next",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / Adventure / RPG",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/3669870/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/dea88cff595dbbf2bf6eb2a306dca9b80c6871ee/header_alt_assets_0.jpg?t=1796909401",
+      "notes": "",
+      "desc": "Explore a warped Manhattan on the brink of paranatural annihilation in this thrilling action-adventure RPG. Unleash the extraordinary powers of Dylan Faden as he fights for his humanity and our survival against a reality-bending cosmic threat.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "3669870",
+      "steamStoreUrl": "https://store.steampowered.com/app/3669870/",
+      "steamReviewLabel": "Very Positive",
+      "steamReviewCount": 27993,
+      "steamPositivePct": 93,
+      "metacriticScore": null
+    },
+    {
       "id": "steam-870780",
       "name": "CONTROL Ultimate Edition",
       "status": "playing",
@@ -189,5 +212,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-12T20:22:14.802Z"
+  "updatedAt": "2026-12-12T20:23:18.347Z"
 }
