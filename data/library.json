@@ -117,8 +117,8 @@
       "name": "HITMAN World of Assassination",
       "status": "completed",
       "platform": "PC",
-      "hours": 0,
-      "rating": "",
+      "hours": 300,
+      "rating": 5,
       "genre": "Action / Adventure",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1659040/library_600x900.jpg",
       "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/a5296d01885f78286a5dea976a039f4b3bc45cf9/header_alt_assets_17.jpg?t=1796219082",
@@ -752,5 +752,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-12T21:01:36.258Z"
+  "updatedAt": "2026-12-12T21:03:53.548Z"
 }
