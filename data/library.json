@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-814380",
+      "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / Adventure",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/814380/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+      "notes": "",
+      "desc": "Game of the Year - The Game Awards 2019 Best Action Game of 2019 - IGN Carve your own clever path to vengeance in the award winning adventure from developer FromSoftware, creators of Bloodborne and the Dark Souls series. Take Revenge. Restore Your Honor. Kill Ingeniously.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "814380",
+      "steamStoreUrl": "https://store.steampowered.com/app/814380/",
+      "steamReviewLabel": "Overwhelmingly Positive",
+      "steamReviewCount": 363565,
+      "steamPositivePct": 95,
+      "metacriticScore": 88
+    },
+    {
       "id": "steam-6850",
       "name": "Hitman 2: Silent Assassin",
       "status": "completed",
@@ -752,5 +775,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-12T21:04:56.014Z"
+  "updatedAt": "2026-12-12T21:17:05.868Z"
 }
