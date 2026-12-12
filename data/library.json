@@ -38,7 +38,7 @@
       "name": "God of War",
       "status": "completed",
       "platform": "PC",
-      "hours": 0,
+      "hours": 40,
       "rating": "",
       "genre": "Action / Adventure / RPG",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1593500/library_600x900.jpg",
@@ -174,5 +174,5 @@
       "desc": ""
     }
   ],
-  "updatedAt": "2026-12-12T20:20:32.337Z"
+  "updatedAt": "2026-12-12T20:21:14.806Z"
 }
