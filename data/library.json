@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-1593500",
+      "name": "God of War",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / Adventure / RPG",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1593500/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg?t=1763059412",
+      "notes": "",
+      "desc": "His vengeance against the Gods of Olympus years behind him, Kratos now lives as a man in the realm of Norse Gods and monsters. It is in this harsh, unforgiving world that he must fight to survive… and teach his son to do the same.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "1593500",
+      "steamStoreUrl": "https://store.steampowered.com/app/1593500/",
+      "steamReviewLabel": "Overwhelmingly Positive",
+      "steamReviewCount": 188814,
+      "steamPositivePct": 96,
+      "metacriticScore": 93
+    },
+    {
       "id": "steam-1245620",
       "name": "ELDEN RING",
       "status": "completed",
@@ -118,5 +141,5 @@
       "desc": ""
     }
   ],
-  "updatedAt": "2026-12-12T20:20:17.682Z"
+  "updatedAt": "2026-12-12T20:20:30.577Z"
 }
