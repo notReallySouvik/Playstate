@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0c0f13" />
+  <meta name="description" content="PLAYSTATE is Anno Un’s gaming logbook. Rise above, Go Beyond." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PLAYSTATE — Anno Un" />
+  <meta property="og:description" content="Rise above, Go Beyond. A personal showcase of worlds played, worlds conquered, and worlds still waiting." />
+  <title>PLAYSTATE — Anno Un's Game Library</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+    :root {
+      --bg: #0c0f13;
+      --panel: #14191f;
+      --panel-2: #1a2028;
+      --panel-3: #202832;
+      --line: rgba(255,255,255,.085);
+      --muted: #89939f;
+      --text: #f1f3f4;
+      --soft: #c4cbd2;
+      --lime: #c8f169;
+      --lime-dark: #a9d64a;
+      --cyan: #7de0d4;
+      --orange: #ffad79;
+      --red: #fa8080;
+      --radius: 18px;
+      --shadow: 0 22px 70px rgba(0,0,0,.38);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--text); background:
+      radial-gradient(ellipse at 78% -10%, rgba(123,224,212,.08), transparent 35%),
+      radial-gradient(ellipse at 10% 35%, rgba(200,241,105,.045), transparent 30%), var(--bg);
+      font-family: Manrope, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    button, input, select, textarea { font: inherit; }
+    button { cursor: pointer; }
+    .app-shell { display: grid; grid-template-columns: 238px minmax(0,1fr); min-height: 100vh; max-width: 1720px; margin: 0 auto; }
+    .sidebar { padding: 28px 18px 22px; border-right: 1px solid var(--line); display:flex; flex-direction:column; gap:34px; background: rgba(12,15,19,.56); }
+    .brand { display:flex; align-items:center; gap:11px; padding: 0 12px; }
+    .brand-mark { width:31px; height:31px; border-radius:10px; background:var(--lime); color:#10150a; display:grid; place-items:center; font-weight:900; font-size:17px; transform:rotate(-7deg); box-shadow:0 0 26px rgba(200,241,105,.19); }
+    .brand-name { font-size:15px; letter-spacing:.17em; font-weight:800; }
+    .brand-name span { color:var(--lime); }
+    .side-label { color:#68727e; font:500 10px 'DM Mono', monospace; letter-spacing:.16em; padding:0 13px; margin-bottom:10px; }
+    .nav { display:grid; gap:5px; }
+    .nav-btn { width:100%; padding:12px 13px; display:flex; align-items:center; gap:13px; border:1px solid transparent; background:transparent; color:#929ca7; border-radius:12px; text-align:left; font-size:13px; font-weight:700; transition:.2s ease; }
+    .nav-btn:hover { color:var(--text); background:rgba(255,255,255,.035); }
+    .nav-btn.active { color:var(--lime); background:rgba(200,241,105,.085); border-color:rgba(200,241,105,.12); }
+    .nav-icon { width:18px; text-align:center; font-size:16px; }
+    .nav-count { margin-left:auto; color:#7f8994; font:11px 'DM Mono', monospace; }
+    .sidebar-bottom { margin-top:auto; }
+    .profile-card { padding:15px; border:1px solid var(--line); border-radius:15px; background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.012)); }
+    .profile-top { display:flex; align-items:center; gap:10px; }
+    .avatar { width:34px; height:34px; display:grid; place-items:center; border-radius:50%; background:linear-gradient(145deg,#d6f48a,#76bdb0); color:#142017; font-weight:900; font-size:12px; }
+    .profile-name { font-size:12px; font-weight:800; }
+    .profile-sub { margin-top:3px; font:10px 'DM Mono',monospace; color:var(--muted); }
+    .profile-note { margin:14px 0 0; color:#77818d; font-size:10px; line-height:1.6; }
+    main { min-width:0; padding:28px clamp(20px,4vw,58px) 64px; }
+    .topbar { display:flex; align-items:center; justify-content:space-between; gap:20px; margin-bottom:35px; }
+    .crumb { color:#69737e; font:11px 'DM Mono',monospace; letter-spacing:.08em; text-transform:uppercase; }
+    .top-actions { display:flex; align-items:center; gap:10px; }
+    .icon-btn { width:39px; height:39px; border:1px solid var(--line); background:rgba(255,255,255,.025); color:#aeb7c0; border-radius:12px; display:grid; place-items:center; transition:.2s; }
+    .icon-btn:hover { border-color:rgba(200,241,105,.35); color:var(--lime); }
+    .primary-btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:11px 16px; border:0; border-radius:11px; background:var(--lime); color:#11170b; font-size:12px; font-weight:900; letter-spacing:.01em; transition:.2s; box-shadow:0 8px 24px rgba(200,241,105,.12); }
+    .primary-btn:hover { background:#d8ff88; transform:translateY(-1px); }
+    .secondary-btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 13px; border:1px solid var(--line); border-radius:10px; background:rgba(255,255,255,.035); color:#d0d6dc; font-size:11px; font-weight:800; transition:.2s; }
+    .secondary-btn:hover { border-color:rgba(255,255,255,.2); background:rgba(255,255,255,.07); }
+    .mobile-brand { display:none; }
+    .hero-head { display:flex; justify-content:space-between; align-items:flex-end; gap:24px; margin-bottom:24px; }
+    .eyebrow { color:var(--lime); font:500 10px 'DM Mono',monospace; letter-spacing:.18em; text-transform:uppercase; display:flex; align-items:center; gap:9px; }
+    .eyebrow:before { content:""; width:18px; height:1px; background:var(--lime); }
+    h1 { margin:12px 0 0; font-size:clamp(34px,4.1vw,58px); line-height:1.03; letter-spacing:-.065em; font-weight:800; }
+    h1 em { font-style:normal; color:var(--lime); }
+    .hero-copy { margin:13px 0 0; color:#88929d; font-size:13px; line-height:1.7; max-width:460px; }
+    .hero-stats { display:flex; gap:25px; padding-bottom:5px; }
+    .hero-stat { min-width:65px; }
+    .hero-stat strong { display:block; font-size:24px; font-weight:800; letter-spacing:-.06em; }
+    .hero-stat span { display:block; margin-top:3px; color:#77818c; font:9px 'DM Mono',monospace; letter-spacing:.1em; text-transform:uppercase; }
+    .featured { position:relative; overflow:hidden; min-height:300px; border:1px solid rgba(255,255,255,.1); border-radius:22px; background:#20262b; box-shadow:var(--shadow); margin-bottom:25px; isolation:isolate; }
+    .featured-art { position:absolute; inset:0; z-index:-2; background-size:cover; background-position:center 43%; transition:transform .8s ease; }
+    .featured:hover .featured-art { transform:scale(1.025); }
+    .featured:after { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg,rgba(7,10,13,.97) 0%,rgba(7,10,13,.84) 35%,rgba(7,10,13,.36) 70%,rgba(7,10,13,.1) 100%),linear-gradient(0deg,rgba(7,10,13,.55),transparent 60%); }
+    .featured-inner { display:flex; flex-direction:column; justify-content:flex-end; align-items:flex-start; min-height:300px; padding:31px clamp(23px,3.3vw,42px); max-width:690px; }
+    .live-tag { display:inline-flex; align-items:center; gap:7px; color:#d9f5b1; background:rgba(172,222,93,.12); border:1px solid rgba(200,241,105,.23); padding:6px 9px; border-radius:7px; font:10px 'DM Mono',monospace; letter-spacing:.1em; text-transform:uppercase; }
+    .live-dot { width:6px; height:6px; border-radius:50%; background:var(--lime); box-shadow:0 0 10px var(--lime); }
+    .featured h2 { margin:15px 0 0; font-size:clamp(27px,3.5vw,42px); letter-spacing:-.055em; line-height:1.05; }
+    .featured-desc { color:#bdc4ca; font-size:12px; max-width:410px; line-height:1.65; margin:10px 0 16px; }
+    .featured-meta { display:flex; flex-wrap:wrap; align-items:center; gap:9px 18px; color:#a8b0b8; font:10px 'DM Mono',monospace; }
+    .featured-meta span { display:flex; align-items:center; gap:6px; }
+    .featured-empty { background:radial-gradient(circle at 80% 25%,rgba(200,241,105,.16),transparent 25%),linear-gradient(125deg,#202a2b,#11171c 65%); }
+    .section-bar { display:flex; justify-content:space-between; align-items:center; gap:18px; margin:34px 0 17px; }
+    .section-title { display:flex; align-items:baseline; gap:10px; }
+    .section-title h3 { margin:0; font-size:16px; letter-spacing:-.035em; }
+    .section-title span { color:#727d88; font:10px 'DM Mono',monospace; }
+    .section-link { border:0; background:transparent; color:var(--lime); font:10px 'DM Mono',monospace; letter-spacing:.05em; text-transform:uppercase; }
+    .section-link:hover { color:#e0ff9c; }
+    .filter-row { display:flex; align-items:center; justify-content:space-between; gap:14px; margin:0 0 16px; }
+    .filters { display:flex; flex-wrap:wrap; gap:7px; }
+    .filter-btn { border:1px solid var(--line); border-radius:8px; color:#88939e; background:rgba(255,255,255,.02); padding:8px 11px; font:10px 'DM Mono',monospace; transition:.18s; }
+    .filter-btn:hover { color:#dce2e7; border-color:rgba(255,255,255,.18); }
+    .filter-btn.active { color:var(--lime); border-color:rgba(200,241,105,.3); background:rgba(200,241,105,.08); }
+    .search-box { position:relative; width:min(215px,38vw); }
+    .search-box input { width:100%; border:1px solid var(--line); border-radius:9px; outline:0; padding:9px 11px 9px 33px; color:var(--text); background:rgba(255,255,255,.025); font-size:11px; }
+    .search-box input:focus { border-color:rgba(200,241,105,.45); }
+    .search-box:before { content:"⌕"; position:absolute; left:11px; top:5px; color:#7b8792; font-size:19px; }
+    .game-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:15px; }
+    .game-card { min-width:0; border:1px solid var(--line); border-radius:15px; background:linear-gradient(155deg,rgba(255,255,255,.045),rgba(255,255,255,.014)); overflow:hidden; cursor:pointer; transition:transform .22s,border-color .22s,background .22s; }
+    .game-card:hover { transform:translateY(-4px); border-color:rgba(200,241,105,.28); background:linear-gradient(155deg,rgba(255,255,255,.07),rgba(255,255,255,.02)); }
+    .cover-img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+    .queue-thumb img { width:100%; height:100%; object-fit:cover; display:block; border-radius:7px; }
+    .game-cover { height:173px; position:relative; overflow:hidden; background:linear-gradient(135deg,var(--c1,#30403e),var(--c2,#111a20)); background-size:cover; background-position:center; }
+    .game-cover:after { content:""; position:absolute; inset:0; background:linear-gradient(0deg,rgba(8,11,14,.7),transparent 55%); }
+    .cover-title { position:absolute; z-index:1; left:14px; right:12px; bottom:13px; font-size:18px; font-weight:800; line-height:1.05; letter-spacing:-.05em; text-shadow:0 2px 12px rgba(0,0,0,.4); }
+    .card-status { position:absolute; z-index:2; top:11px; left:11px; padding:5px 7px; border-radius:6px; font:9px 'DM Mono',monospace; text-transform:uppercase; letter-spacing:.07em; backdrop-filter:blur(12px); }
+    .status-playing { color:#e7ffba; background:rgba(27,49,19,.7); border:1px solid rgba(200,241,105,.28); }
+    .status-next { color:#a8e8e1; background:rgba(13,49,49,.75); border:1px solid rgba(125,224,212,.22); }
+    .status-completed { color:#c4cbd2; background:rgba(38,43,49,.8); border:1px solid rgba(255,255,255,.15); }
+    .status-paused { color:#ffbf91; background:rgba(64,37,21,.8); border:1px solid rgba(255,173,121,.2); }
+    .game-info { padding:13px 13px 12px; }
+    .game-title { font-size:12px; font-weight:800; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    .game-sub { color:#7e8995; font:9px 'DM Mono',monospace; margin-top:5px; display:flex; justify-content:space-between; gap:5px; }
+    .game-bottom { display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--line); margin-top:12px; padding-top:10px; color:#89939d; font:9px 'DM Mono',monospace; }
+    .rating { color:#e6d58b; }
+    .empty-state { grid-column:1/-1; min-height:160px; border:1px dashed rgba(255,255,255,.13); border-radius:14px; display:grid; place-items:center; text-align:center; padding:25px; color:#8a949e; font-size:12px; line-height:1.7; }
+    .empty-state strong { display:block; color:#d8dde2; font-size:14px; margin-bottom:3px; }
+    .lower-grid { display:grid; grid-template-columns:1.2fr .8fr; gap:16px; margin-top:34px; }
+    .panel { border:1px solid var(--line); background:rgba(255,255,255,.025); border-radius:16px; padding:19px; min-width:0; }
+    .panel-head { display:flex; align-items:center; justify-content:space-between; margin-bottom:16px; }
+    .panel-head h3 { margin:0; font-size:13px; letter-spacing:-.02em; }
+    .panel-kicker { color:#77828d; font:9px 'DM Mono',monospace; text-transform:uppercase; letter-spacing:.1em; }
+    .queue-list { display:grid; gap:9px; }
+    .queue-item { display:flex; align-items:center; gap:11px; padding:9px; border-radius:10px; background:rgba(255,255,255,.025); }
+    .queue-thumb { width:42px; height:49px; border-radius:7px; flex:none; background:linear-gradient(135deg,var(--c1,#29403d),var(--c2,#1a1f28)); background-size:cover; background-position:center; }
+    .queue-main { min-width:0; flex:1; }
+    .queue-title { font-size:11px; font-weight:800; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    .queue-detail { margin-top:4px; color:#7f8994; font:9px 'DM Mono',monospace; }
+    .queue-rank { color:#68737f; font:10px 'DM Mono',monospace; }
+    .insight-number { font-size:33px; font-weight:800; letter-spacing:-.07em; margin:3px 0 4px; }
+    .insight-copy { color:#818c97; font-size:10px; line-height:1.6; }
+    .mini-bars { display:flex; align-items:flex-end; height:67px; gap:7px; margin:15px 0 9px; }
+    .mini-bar { flex:1; border-radius:4px 4px 2px 2px; background:linear-gradient(180deg,var(--lime),rgba(200,241,105,.2)); min-height:8px; opacity:.8; }
+    .bar-labels { display:flex; justify-content:space-between; color:#66717c; font:8px 'DM Mono',monospace; }
+    footer { color:#5e6873; font:9px 'DM Mono',monospace; margin-top:38px; display:flex; justify-content:space-between; gap:15px; border-top:1px solid var(--line); padding-top:16px; }
+    footer span:last-child { color:#8c969f; }
+    /* Modal */
+    .modal-backdrop { position:fixed; inset:0; z-index:20; display:none; align-items:center; justify-content:center; padding:18px; background:rgba(3,5,7,.76); backdrop-filter:blur(10px); }
+    .modal-backdrop.open { display:flex; }
+    .modal { width:min(590px,100%); max-height:min(92vh,820px); overflow:auto; border:1px solid rgba(255,255,255,.13); border-radius:19px; background:#151b21; box-shadow:0 28px 100px rgba(0,0,0,.65); }
+    .modal-head { padding:21px 23px 15px; display:flex; align-items:flex-start; justify-content:space-between; border-bottom:1px solid var(--line); }
+    .modal-head h3 { margin:0; font-size:18px; letter-spacing:-.045em; }
+    .modal-head p { margin:5px 0 0; color:#84909b; font-size:10px; }
+    .close-btn { width:30px; height:30px; border:1px solid var(--line); border-radius:8px; color:#aab3bb; background:rgba(255,255,255,.03); font-size:17px; }
+    .form-grid { padding:19px 23px 23px; display:grid; grid-template-columns:1fr 1fr; gap:13px; }
+    .field { display:grid; gap:6px; min-width:0; }
+    .field.full { grid-column:1/-1; }
+    .field label { color:#8b96a1; font:9px 'DM Mono',monospace; text-transform:uppercase; letter-spacing:.1em; }
+    .field input,.field select,.field textarea { width:100%; border:1px solid rgba(255,255,255,.1); border-radius:9px; outline:0; color:#edf0f2; background:#0e1318; padding:10px 11px; font-size:11px; }
+    .field select { color-scheme:dark; }
+    .field textarea { min-height:74px; resize:vertical; }
+    .field input:focus,.field select:focus,.field textarea:focus { border-color:rgba(200,241,105,.48); }
+    .form-actions { grid-column:1/-1; display:flex; justify-content:space-between; align-items:center; gap:10px; padding-top:7px; }
+    .danger-btn { border:0; background:transparent; color:#f28c8c; font-size:10px; font-weight:800; padding:8px; }
+    .modal-detail-cover { height:165px; background-size:cover; background-position:center; position:relative; }
+    .modal-detail-cover:after { content:""; position:absolute; inset:0; background:linear-gradient(0deg,rgba(12,16,20,.9),transparent 70%); }
+    .detail-content { padding:0 22px 23px; }
+    .detail-title { font-size:26px; letter-spacing:-.06em; margin:-8px 0 4px; position:relative; z-index:1; }
+    .detail-sub { color:#94a0aa; font:10px 'DM Mono',monospace; margin-bottom:16px; }
+    .detail-note { font-size:12px; color:#c3cbd2; line-height:1.7; margin:0 0 19px; }
+    .detail-actions { display:flex; flex-wrap:wrap; gap:8px; }
+    .toast { position:fixed; z-index:40; bottom:22px; left:50%; transform:translate(-50%,20px); opacity:0; pointer-events:none; border:1px solid rgba(200,241,105,.25); background:#1a2418; color:#e3f4c5; padding:10px 15px; border-radius:10px; font-size:11px; box-shadow:var(--shadow); transition:.25s; }
+    .toast.show { opacity:1; transform:translate(-50%,0); }
+    .mobile-bottom { display:none; }
+
+    /* Game discovery + metadata */
+    .lookup-modal { width:min(850px,100%); }
+    .lookup-search { padding:17px 22px 12px; }
+    .lookup-search-row { display:flex; gap:9px; }
+    .lookup-search-row input { flex:1; min-width:0; border:1px solid rgba(255,255,255,.12); border-radius:10px; outline:0; color:var(--text); background:#0d1217; padding:12px 14px; font-size:12px; }
+    .lookup-search-row input:focus { border-color:rgba(200,241,105,.5); }
+    .lookup-helper { color:#7f8a95; font-size:10px; line-height:1.6; margin-top:9px; }
+    .lookup-state { margin:0 22px; padding:10px 12px; color:#a9b4bd; border:1px solid rgba(255,255,255,.07); border-radius:9px; background:rgba(255,255,255,.025); font-size:10px; }
+    .lookup-results { display:grid; gap:10px; padding:13px 22px 18px; }
+    .lookup-result { display:grid; grid-template-columns:68px minmax(0,1fr) auto; gap:13px; align-items:center; border:1px solid rgba(255,255,255,.075); background:rgba(255,255,255,.025); border-radius:12px; padding:10px; }
+    .lookup-poster img { width:100%; height:100%; object-fit:cover; display:block; border-radius:7px; }
+    .lookup-poster { width:68px; height:88px; border-radius:7px; background:linear-gradient(135deg,#35454a,#171e25); background-size:cover; background-position:center; }
+    .lookup-info { min-width:0; }
+    .lookup-title { font-size:12px; font-weight:800; letter-spacing:-.02em; }
+    .lookup-desc { color:#909ba5; font-size:10px; line-height:1.55; margin-top:5px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+    .lookup-meta { display:flex; flex-wrap:wrap; gap:6px 12px; margin-top:7px; color:#a5b0ba; font:9px 'DM Mono',monospace; }
+    .lookup-actions { display:grid; grid-template-columns:repeat(2,minmax(80px,1fr)); gap:5px; min-width:174px; }
+    .lookup-actions button { border:1px solid rgba(255,255,255,.11); color:#c8d0d6; background:rgba(255,255,255,.035); border-radius:7px; padding:7px 8px; font:9px 'DM Mono',monospace; white-space:nowrap; }
+    .lookup-actions button:hover { border-color:rgba(200,241,105,.42); color:var(--lime); }
+    .lookup-actions button:disabled { opacity:.45; cursor:wait; }
+    .lookup-footer { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:13px 22px 19px; border-top:1px solid var(--line); color:#84909b; font-size:10px; }
+    .lookup-runtime { color:var(--lime); }
+    .lookup-more { display:flex; justify-content:center; padding:14px 0 4px; }
+    .lookup-source-link { color:#93a0ab; text-decoration:underline; text-underline-offset:3px; }
+    .detail-facts { display:flex; flex-wrap:wrap; gap:7px; margin:0 0 13px; }
+    .detail-fact { border:1px solid rgba(255,255,255,.09); background:rgba(255,255,255,.035); border-radius:7px; padding:6px 8px; color:#c1cad1; font:9px 'DM Mono',monospace; }
+    .detail-note { margin-bottom:9px; }
+    .detail-user-note { color:#8a96a1; font-size:10px; line-height:1.65; margin:0 0 18px; }
+    .settings-modal { width:min(520px,100%); }
+    .settings-body { padding:20px 22px 22px; }
+    .settings-source { border:1px solid rgba(200,241,105,.16); border-radius:12px; background:rgba(200,241,105,.035); padding:15px; }
+    .settings-source-title { display:flex; justify-content:space-between; align-items:center; gap:10px; font-size:12px; }
+    .connection-pill { color:#84909b; font:9px 'DM Mono',monospace; letter-spacing:.07em; }
+    .connection-pill.connected { color:var(--lime); }
+    .settings-source p,.settings-footnote { color:#8d99a4; font-size:10px; line-height:1.7; }
+    .settings-source label { display:block; margin:13px 0 6px; color:#9ca8b2; font:9px 'DM Mono',monospace; text-transform:uppercase; letter-spacing:.1em; }
+    .settings-source input { width:100%; border:1px solid rgba(255,255,255,.12); background:#0d1217; color:var(--text); border-radius:8px; outline:0; padding:11px; font-size:11px; }
+    .settings-links { display:flex; gap:14px; margin-top:10px; font-size:10px; }
+    .settings-links a { color:var(--lime); text-decoration:none; }
+    .settings-actions { display:flex; align-items:center; justify-content:space-between; margin-top:16px; }
+    .settings-footnote { margin:13px 2px 0; }
+    .top-actions { flex-wrap:wrap; }
+    @media (max-width:650px) {
+      .top-actions { gap:6px; }
+      .top-actions .secondary-btn { padding:9px 10px; font-size:10px; }
+      .top-actions .primary-btn { padding:9px 10px; font-size:9px; }
+      .lookup-result { grid-template-columns:52px minmax(0,1fr); align-items:start; gap:10px; }
+      .lookup-poster { width:52px; height:70px; }
+      .lookup-actions { grid-column:1/-1; min-width:0; grid-template-columns:repeat(4,minmax(0,1fr)); }
+      .lookup-actions button { padding:8px 4px; font-size:8px; }
+      .lookup-search,.lookup-results { padding-left:14px; padding-right:14px; }
+      .lookup-state { margin-left:14px; margin-right:14px; }
+      .lookup-footer { padding-left:14px; padding-right:14px; }
+    }
+
+    @media (max-width:1180px) { .game-grid{grid-template-columns:repeat(3,minmax(0,1fr));} .game-cover{height:190px;} }
+    @media (max-width:900px) { .app-shell{grid-template-columns:1fr;} .sidebar{display:none;} main{padding:20px 22px 90px;} .mobile-brand{display:flex;align-items:center;gap:9px;} .topbar{margin-bottom:29px;} .game-grid{grid-template-columns:repeat(3,minmax(0,1fr));} .mobile-bottom{position:fixed;display:flex;z-index:15;left:12px;right:12px;bottom:12px;padding:8px;border:1px solid rgba(255,255,255,.12);border-radius:15px;background:rgba(18,23,29,.92);backdrop-filter:blur(18px);justify-content:space-around;box-shadow:0 10px 40px rgba(0,0,0,.4);} .mobile-bottom button{border:0;background:transparent;color:#7d8893;padding:7px 12px;font-size:10px;display:grid;gap:4px;justify-items:center;} .mobile-bottom button.active{color:var(--lime);} .mobile-bottom .m-icon{font-size:16px;} }
+    @media (max-width:650px) { main{padding:17px 15px 88px;} .topbar{margin-bottom:25px;} .crumb{display:none;} .hero-head{display:block;} .hero-stats{margin-top:22px;gap:27px;} .featured,.featured-inner{min-height:285px;} .featured-inner{padding:22px;} .featured:after{background:linear-gradient(90deg,rgba(7,10,13,.94),rgba(7,10,13,.6) 72%,rgba(7,10,13,.28)),linear-gradient(0deg,rgba(7,10,13,.45),transparent 60%);} .section-bar{margin-top:29px;} .filter-row{align-items:flex-start;flex-direction:column;} .search-box{width:100%;} .search-box input{padding-top:11px;padding-bottom:11px;} .game-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;} .game-cover{height:155px;} .cover-title{font-size:16px;} .game-info{padding:11px;} .lower-grid{grid-template-columns:1fr;} .hero-copy{font-size:12px;} .hero-stats{justify-content:flex-start;} footer{font-size:8px;} .form-grid{grid-template-columns:1fr;} .field.full,.form-actions{grid-column:1;} .top-actions .primary-btn{padding:10px 12px;font-size:10px;} }
+    @media (max-width:390px) { .game-grid{grid-template-columns:1fr 1fr;} .game-cover{height:135px;} .hero-stat strong{font-size:21px;} }
+  </style>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">P</div><div class="brand-name">PLAY<span>STATE</span></div></div>
+    <div>
+      <div class="side-label">YOUR SPACE</div>
+      <nav class="nav">
+        <button class="nav-btn active" data-view="all"><span class="nav-icon">▦</span> Overview <span class="nav-count" id="count-all">06</span></button>
+        <button class="nav-btn" data-view="playing"><span class="nav-icon">◉</span> Currently playing <span class="nav-count" id="count-playing">03</span></button>
+        <button class="nav-btn" data-view="next"><span class="nav-icon">⌁</span> Next on list <span class="nav-count" id="count-next">00</span></button>
+        <button class="nav-btn" data-view="completed"><span class="nav-icon">✓</span> Completed <span class="nav-count" id="count-completed">03</span></button>
+      </nav>
+    </div>
+    <div>
+      <div class="side-label">COLLECTION</div>
+      <nav class="nav">
+        <button class="nav-btn" id="exportBtn"><span class="nav-icon">⇩</span> Export library</button>
+        <button class="nav-btn" id="importBtn"><span class="nav-icon">⇧</span> Import library</button>
+        <input id="importFile" type="file" accept="application/json" hidden />
+      </nav>
+    </div>
+    <div class="sidebar-bottom">
+      <div class="profile-card">
+        <div class="profile-top"><div class="avatar">AU</div><div><div class="profile-name">Anno Un</div><div class="profile-sub">@Asgardian476</div></div></div>
+        <p class="profile-note">Rise above, Go Beyond.</p>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <div class="topbar">
+      <div class="mobile-brand"><div class="brand-mark">P</div><div class="brand-name">PLAY<span>STATE</span></div></div>
+      <div class="crumb">LIBRARY <span style="color:#46515c">/</span> <span id="crumbView">OVERVIEW</span></div>
+      <div class="top-actions">
+        <button class="icon-btn" id="exportTop" title="Export library">⇩</button>
+        <button class="secondary-btn" id="searchGamesBtn">⌕ Search games</button>
+        <button class="icon-btn" id="dataSettingsBtn" title="Game data settings">⚙</button>
+        <button class="primary-btn" id="addGameBtn"><span style="font-size:16px;line-height:10px">＋</span> Manual add</button>
+      </div>
+    </div>
+
+    <div class="hero-head">
+      <div>
+        <div class="eyebrow">THE PLAYER'S LOGBOOK</div>
+        <h1>Your games.<br /><em>Your story.</em></h1>
+        <p class="hero-copy">Every world you’ve stepped into, every quest still waiting. One place to keep your gaming life in orbit.</p>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong id="stat-total">06</strong><span>In library</span></div>
+        <div class="hero-stat"><strong id="stat-hours">0h</strong><span>Estimated library runtime</span></div>
+        <div class="hero-stat"><strong id="stat-done">03</strong><span>Finished</span></div>
+      </div>
+    </div>
+
+    <section id="featuredSection">
+      <div class="featured" id="featuredCard">
+        <div class="featured-art" id="featuredArt"></div>
+        <div class="featured-inner">
+          <div class="live-tag"><span class="live-dot"></span> CURRENTLY IN YOUR ROTATION</div>
+          <h2 id="featuredTitle">Cyberpunk 2077</h2>
+          <p class="featured-desc" id="featuredDesc">Night City is calling. The city never sleeps, and neither does your next questionable decision.</p>
+          <div class="featured-meta"><span>◷ <b id="featuredHours" style="font-weight:500">42 hours in</b></span><span>⌖ <b id="featuredPlatform" style="font-weight:500">PC</b></span><span>✦ <b id="featuredGenre" style="font-weight:500">RPG / Open World</b></span></div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="section-bar">
+      <div class="section-title"><h3 id="libraryHeading">Your library</h3><span id="libraryCount">06 TITLES</span></div>
+      <button class="section-link" id="clearFilter">VIEW ALL ↗</button>
+    </div>
+    <div class="filter-row">
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-filter="all">ALL GAMES</button>
+        <button class="filter-btn" data-filter="playing">PLAYING</button>
+        <button class="filter-btn" data-filter="next">UP NEXT</button>
+        <button class="filter-btn" data-filter="completed">COMPLETED</button>
+        <button class="filter-btn" data-filter="paused">ON HOLD</button>
+      </div>
+      <div class="search-box"><input id="searchInput" type="search" placeholder="Find a game..." aria-label="Search games" /></div>
+    </div>
+    <div class="game-grid" id="gameGrid"></div>
+
+    <div class="lower-grid">
+      <section class="panel">
+        <div class="panel-head"><h3>The queue</h3><span class="panel-kicker">UP NEXT · IN ORDER</span></div>
+        <div class="queue-list" id="queueList"></div>
+      </section>
+      <section class="panel">
+        <div class="panel-head"><h3>Your player stats</h3><span class="panel-kicker">LIBRARY TOTALS</span></div>
+        <div class="insight-number" id="insightHours">126<span style="font-size:14px;color:#8a949e;letter-spacing:0;margin-left:3px">hrs</span></div>
+        <div class="insight-copy" id="insightCopy">Total personal playtime entered across your library.</div>
+        <div class="insight-copy" style="margin-top:14px">Only the hours you choose to enter are counted. No automatic session tracking.</div>
+      </section>
+    </div>
+    <footer><span>PLAYSTATE © 2026 · BUILT FOR YOUR BACKLOG</span><span>DATA: <a href="https://store.steampowered.com/" target="_blank" rel="noopener">STEAM</a> · <a href="https://igdb.com/" target="_blank" rel="noopener">IGDB</a> · ONE MORE QUEST WON’T HURT.</span></footer>
+  </main>
+</div>
+
+<nav class="mobile-bottom">
+  <button class="active" data-view="all"><span class="m-icon">▦</span>Overview</button>
+  <button data-view="playing"><span class="m-icon">◉</span>Playing</button>
+  <button data-view="next"><span class="m-icon">⌁</span>Up next</button>
+  <button data-view="completed"><span class="m-icon">✓</span>Done</button>
+</nav>
+
+<div class="modal-backdrop" id="gameModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <div class="modal-head"><div><h3 id="modalTitle">Add to your library</h3><p>Give this world a place in your collection.</p></div><button class="close-btn" id="closeModal" aria-label="Close">×</button></div>
+    <form class="form-grid" id="gameForm">
+      <input type="hidden" id="gameId" />
+      <div class="field full"><label for="gameName">Game title *</label><input id="gameName" required maxlength="70" placeholder="e.g. The Legend of Zelda: Tears of the Kingdom" /></div>
+      <div class="field"><label for="gameStatus">Status</label><select id="gameStatus"><option value="playing">Currently playing</option><option value="next">Next on list</option><option value="completed">Completed</option><option value="paused">On hold</option></select></div>
+      <div class="field"><label for="gamePlatform">Platform</label><input id="gamePlatform" maxlength="35" placeholder="PC, PS5, Switch..." /></div>
+      <div class="field"><label for="gameHours">Your hours played</label><input id="gameHours" type="number" min="0" max="99999" step="1" value="0" /></div>
+
+      <div class="field"><label for="gameRating">Your rating</label><select id="gameRating"><option value="">Not rated</option><option value="5">★★★★★ · 5</option><option value="4">★★★★☆ · 4</option><option value="3">★★★☆☆ · 3</option><option value="2">★★☆☆☆ · 2</option><option value="1">★☆☆☆☆ · 1</option></select></div>
+      <div class="field"><label for="gameGenre">Genre</label><input id="gameGenre" maxlength="40" placeholder="Action RPG, Indie..." /></div>
+
+      <div class="field full"><label for="gameCover">Cover image URL (optional)</label><input id="gameCover" type="url" placeholder="https://..." /></div>
+      <div class="field full"><label for="gameNotes">Your notes</label><textarea id="gameNotes" maxlength="500" placeholder="A thought, a memory, or why this one is on your list..."></textarea></div>
+      <div class="form-actions"><button type="button" class="danger-btn" id="deleteGame" style="visibility:hidden">Remove game</button><div style="display:flex;gap:8px;margin-left:auto"><button type="button" class="secondary-btn" id="cancelModal">Cancel</button><button type="submit" class="primary-btn">Save game ↗</button></div></div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+  <div class="modal">
+    <div class="modal-detail-cover" id="detailCover"></div>
+    <div class="detail-content"><h3 class="detail-title" id="detailTitle">Game title</h3><div class="detail-sub" id="detailSub"></div><div class="detail-facts" id="detailFacts"></div><p class="detail-note" id="detailDescription"></p><p class="detail-user-note" id="detailNote"></p><div class="detail-actions"><button class="primary-btn" id="detailEdit">Edit details</button><button class="secondary-btn" id="detailStatus">Mark completed</button><button class="secondary-btn" id="detailClose">Close</button></div></div>
+  </div>
+</div>
+<div class="modal-backdrop" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchModalTitle">
+  <div class="modal lookup-modal">
+    <div class="modal-head"><div><h3 id="searchModalTitle">Find your next game</h3><p>Search the Steam catalogue, browse more results, or add a game that lives elsewhere.</p></div><button class="close-btn" id="closeSearchModal" aria-label="Close">×</button></div>
+    <div class="lookup-search"><div class="lookup-search-row"><input id="gameSearchInput" type="search" placeholder="Search games — e.g. Control, Hades, Alan Wake 2" autocomplete="off" /><button class="primary-btn" id="runGameSearch">Search ↗</button></div><div class="lookup-helper" id="lookupHelper">Searches the broader Steam game catalogue with pagination. Games not listed on Steam can still be added manually.</div></div>
+    <div class="lookup-state" id="searchState">Type a title above to explore the catalogue.</div>
+    <div class="lookup-results" id="searchResults"></div>
+    <div class="lookup-footer"><span>Can't find a title or prefer your own entry?</span><button class="secondary-btn" id="searchManualAdd">Add manually</button></div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+  <div class="modal settings-modal">
+    <div class="modal-head"><div><h3 id="settingsTitle">Game data settings</h3><p>Optional game-time estimates from IGDB.</p></div><button class="close-btn" id="closeSettingsModal" aria-label="Close">×</button></div>
+    <div class="settings-body">
+      <div class="settings-source"><div class="settings-source-title"><strong>Persistent JSON library</strong><span id="jsonStorageState" class="connection-pill">CHECKING</span></div><p>Your library is stored in <code>data/library.json</code> in this project’s GitHub repository. Visitors can read it; only someone with the private edit key can change it. Each save commits the updated JSON file through GitHub. No database is used.</p><div class="field"><label for="editKeyInput">PLAYSTATE edit key</label><input id="editKeyInput" type="password" autocomplete="off" placeholder="Enter your private edit key" /></div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="primary-btn" id="unlockEditing">Unlock editing</button><button class="secondary-btn" id="reloadCloudLibrary">Reload saved library</button></div><div class="settings-footnote" id="jsonStorageHelp">Configure the GitHub and PLAYSTATE_EDIT_KEY environment variables in Vercel. Keep the edit key private.</div></div>
+      <div class="settings-source"><div class="settings-source-title"><strong>IGDB time-to-beat estimates</strong><span id="igdbConnectionState" class="connection-pill">NOT CONFIGURED</span></div><p>PLAYSTATE no longer uses HowLongToBeat. IGDB provides its own community-submitted time-to-beat estimates, but its official API requires a free Twitch developer application. For a Vercel deployment, add <code>IGDB_CLIENT_ID</code> and <code>IGDB_CLIENT_SECRET</code> under Project → Settings → Environment Variables, then redeploy. For local use, add them to a private <code>.env</code> file. Without credentials, the library and Steam search work normally.</p><div class="settings-links"><a href="https://api-docs.igdb.com/" target="_blank" rel="noopener">IGDB API documentation ↗</a><a href="https://dev.twitch.tv/console/apps" target="_blank" rel="noopener">Twitch developer console ↗</a></div><div class="settings-footnote">Runtime estimates are optional and will never be invented. Personal hours played are your own entries and are kept separate.</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const STORE_KEY = 'playstate-library-v3';
+  const defaultGames = [
+    {id:'steam-2322010',name:'God of War Ragnarök',status:'playing',steamAppId:'2322010',steamStoreUrl:'https://store.steampowered.com/app/2322010/',cover:'https://cdn.akamai.steamstatic.com/steam/apps/2322010/library_600x900.jpg',coverFallback:'https://cdn.akamai.steamstatic.com/steam/apps/2322010/header.jpg',hours:0,rating:'',notes:'',desc:''},
+    {id:'steam-870780',name:'Control',status:'playing',steamAppId:'870780',steamStoreUrl:'https://store.steampowered.com/app/870780/',cover:'https://cdn.akamai.steamstatic.com/steam/apps/870780/library_600x900.jpg',coverFallback:'https://cdn.akamai.steamstatic.com/steam/apps/870780/header.jpg',hours:0,rating:'',notes:'',desc:''},
+    {id:'steam-1245620',name:'Elden Ring',status:'playing',steamAppId:'1245620',steamStoreUrl:'https://store.steampowered.com/app/1245620/',cover:'https://cdn.akamai.steamstatic.com/steam/apps/1245620/library_600x900.jpg',coverFallback:'https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg',hours:0,rating:'',notes:'',desc:''},
+    {id:'steam-2622380',name:'Elden Ring Nightreign',status:'completed',steamAppId:'2622380',steamStoreUrl:'https://store.steampowered.com/app/2622380/',cover:'https://cdn.akamai.steamstatic.com/steam/apps/2622380/library_600x900.jpg',coverFallback:'https://cdn.akamai.steamstatic.com/steam/apps/2622380/header.jpg',hours:0,rating:'',notes:'',desc:''},
+    {id:'steam-10150',name:'Prototype',status:'completed',steamAppId:'10150',steamStoreUrl:'https://store.steampowered.com/app/10150/',cover:'https://cdn.akamai.steamstatic.com/steam/apps/10150/library_600x900.jpg',coverFallback:'https://cdn.akamai.steamstatic.com/steam/apps/10150/header.jpg',hours:0,rating:'',notes:'',desc:''},
+    {id:'steam-115320',name:'Prototype 2',status:'completed',steamAppId:'115320',steamStoreUrl:'https://store.steampowered.com/app/115320/',cover:'https://cdn.akamai.steamstatic.com/steam/apps/115320/library_600x900.jpg',coverFallback:'https://cdn.akamai.steamstatic.com/steam/apps/115320/header.jpg',hours:0,rating:'',notes:'',desc:''}
+  ];
+  let games = loadGames();
+  let cloudSha = null;
+  let cloudSaveTimer = null;
+  let cloudSaveQueue = Promise.resolve();
+  let cloudReady = false;
+  let activeFilter = 'all';
+  let selectedId = null;
+  let toastTimer;
+  let searchSequence = 0;
+  let currentSearchResults = [];
+  let searchPage = 0;
+  let searchHasMore = false;
+  const steamMetadataCache = new Map();
+
+  function loadGames() {
+    try {
+      const saved = localStorage.getItem(STORE_KEY) || localStorage.getItem('playstate-library-v2');
+      const value = saved ? JSON.parse(saved) : structuredClone(defaultGames);
+      return Array.isArray(value) ? value.map(g => {
+        const cleaned={...g, hours:Number(g.hours)||0};
+        delete cleaned.progress; delete cleaned.mainStoryHours; delete cleaned.mainExtraHours; delete cleaned.completionistHours;
+        delete cleaned.hltbId; delete cleaned.hltbUrl; delete cleaned.runtimeSource;
+        return cleaned;
+      }) : structuredClone(defaultGames);
+    } catch { return structuredClone(defaultGames); }
+  }
+  function validHours(v) { if (v === '' || v === null || v === undefined) return null; const n=Number(v); return Number.isFinite(n) && n >= 0 ? n : null; }
+  function persist() {
+    localStorage.setItem(STORE_KEY, JSON.stringify(games));
+    if (!cloudReady) return;
+    clearTimeout(cloudSaveTimer);
+    cloudSaveTimer = setTimeout(saveCloudLibrary, 500);
+  }
+
+  async function loadCloudLibrary() {
+    const state = $('jsonStorageState');
+    try {
+      const response = await fetch('/api/library', { cache: 'no-store' });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || 'JSON storage is not configured.');
+      if (!Array.isArray(data.games)) throw new Error('The JSON library does not contain a games array.');
+      games = data.games.map(g => ({ ...g, hours: Number(g.hours) || 0 }));
+      cloudReady = true;
+      cloudSha = data.sha || null;
+      localStorage.setItem(STORE_KEY, JSON.stringify(games));
+      render();
+      state.textContent = 'CONNECTED'; state.classList.add('connected');
+      $('jsonStorageHelp').textContent = `Loaded ${games.length} games from data/library.json. Enter your edit key to save changes to GitHub.`;
+    } catch (error) {
+      cloudReady = false;
+      state.textContent = 'NOT CONNECTED'; state.classList.remove('connected');
+      $('jsonStorageHelp').textContent = `${error.message} Local browser storage remains available as a fallback.`;
+    }
+  }
+
+  async function saveCloudLibrary() {
+    const editKey = sessionStorage.getItem('playstate-edit-key');
+    if (!editKey || !cloudReady) return;
+    cloudSaveQueue = cloudSaveQueue.then(async () => {
+      const payload = { games: JSON.parse(JSON.stringify(games)), expectedSha: cloudSha };
+      const response = await fetch('/api/library', {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json', 'x-playstate-edit-key': editKey },
+        body: JSON.stringify({ library: { games: payload.games }, expectedSha: payload.expectedSha })
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(data.error || 'Cloud save failed.');
+      cloudSha = data.sha || cloudSha;
+      $('jsonStorageHelp').textContent = `Saved to data/library.json at ${new Date().toLocaleTimeString()}.`;
+      return true;
+    }).catch(error => {
+      $('jsonStorageHelp').textContent = `Cloud save failed: ${error.message} Your changes remain in this browser only. Reload the shared JSON before retrying if another edit happened elsewhere.`;
+      showToast('Cloud save failed. Check Settings.');
+      return false;
+    });
+    return cloudSaveQueue;
+  }
+  function escapeHTML(value='') { return String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+  function statusLabel(s) { return ({playing:'Playing',next:'Up next',completed:'Completed',paused:'On hold'})[s] || 'Playing'; }
+  function statusClass(s) { return ({playing:'status-playing',next:'status-next',completed:'status-completed',paused:'status-paused'})[s] || 'status-playing'; }
+  function cardStyle(g) { return `--c1:${g.colors?.[0] || '#30403e'};--c2:${g.colors?.[1] || '#111a20'};`; }
+  function coverStyle(g) { const fallback=g.coverFallback?`,url("${String(g.coverFallback).replace(/"/g,'%22')}")`:''; return g.cover ? `background-image:linear-gradient(0deg,rgba(8,11,14,.64),transparent 60%),url("${String(g.cover).replace(/"/g,'%22')}")${fallback}` : ''; }
+  function formatHours(n) { const v=Number(n)||0; return Number.isInteger(v)?String(v):v.toFixed(1); }
+  function showToast(message) { const t=$('toast'); t.textContent=message; t.classList.add('show'); clearTimeout(toastTimer); toastTimer=setTimeout(()=>t.classList.remove('show'),2500); }
+  function safeImage(url) { try { const u=new URL(url); return ['https:','http:'].includes(u.protocol) ? u.href : ''; } catch { return ''; } }
+
+  function render() {
+    const counts = {all:games.length,playing:games.filter(g=>g.status==='playing').length,next:games.filter(g=>g.status==='next').length,completed:games.filter(g=>g.status==='completed').length};
+    $('count-all').textContent=String(counts.all).padStart(2,'0'); $('count-playing').textContent=String(counts.playing).padStart(2,'0'); $('count-next').textContent=String(counts.next).padStart(2,'0'); $('count-completed').textContent=String(counts.completed).padStart(2,'0');
+    const personalHours=games.reduce((sum,g)=>sum+(Number(g.hours)||0),0);
+    const estimatedGames=games.filter(g=>Number(g.igdbNormallyHours)>0);
+    const estimatedTotal=estimatedGames.reduce((sum,g)=>sum+Number(g.igdbNormallyHours),0);
+    $('stat-total').textContent=String(games.length).padStart(2,'0'); $('stat-hours').textContent=estimatedGames.length?formatHours(estimatedTotal)+'h':'—'; $('stat-done').textContent=String(counts.completed).padStart(2,'0');
+    $('insightHours').innerHTML=`${formatHours(personalHours)}<span style="font-size:14px;color:#8a949e;letter-spacing:0;margin-left:3px">hrs</span>`;
+    $('insightCopy').textContent='Total personal playtime entered across your library. The estimate above uses IGDB normal-play averages where available.';
+    renderFeatured(); renderGrid(); renderQueue();
+  }
+  function renderFeatured() {
+    const g=games.find(x=>x.status==='playing');
+    if (!g) {
+      $('featuredCard').classList.add('featured-empty'); $('featuredArt').style.backgroundImage='radial-gradient(circle at 78% 22%,rgba(200,241,105,.22),transparent 22%),linear-gradient(125deg,#273632,#11171c 70%)';
+      $('featuredTitle').textContent='A new world awaits.'; $('featuredDesc').textContent='You don’t have anything marked as currently playing. Pick a game and make it your next adventure.'; $('featuredHours').textContent='0 hours in'; $('featuredPlatform').textContent='YOUR LIBRARY'; $('featuredGenre').textContent='READY WHEN YOU ARE'; 
+      return;
+    }
+    $('featuredCard').classList.remove('featured-empty');
+    const featuredFallback=g.coverFallback?`,url("${String(g.coverFallback).replace(/"/g,'%22')}")`:'';
+    $('featuredArt').style.backgroundImage = (g.coverFallback||g.cover) ? `linear-gradient(90deg,rgba(7,10,13,.14),rgba(7,10,13,.1)),url("${String(g.coverFallback||g.cover).replace(/"/g,'%22')}")` : `linear-gradient(125deg,${g.colors?.[0]||'#30403e'},${g.colors?.[1]||'#111a20'})`;
+    $('featuredTitle').textContent=g.name; $('featuredDesc').textContent=g.desc || g.notes || 'Pick up where you left off.'; $('featuredHours').textContent=(g.hours||0)+' hours played'; $('featuredPlatform').textContent=g.platform||'Platform not set'; $('featuredGenre').textContent=g.genre||'Genre not set';
+  }
+  function renderGrid() {
+    const query=$('searchInput').value.trim().toLowerCase();
+    const filtered=games.filter(g=>(activeFilter==='all'||g.status===activeFilter) && (!query || [g.name,g.platform,g.genre,g.notes,g.desc].join(' ').toLowerCase().includes(query)));
+    $('libraryHeading').textContent=activeFilter==='all'?'Your library':({playing:'Currently playing',next:'Next on your list',completed:'Completed games',paused:'On hold'})[activeFilter];
+    $('libraryCount').textContent=String(filtered.length).padStart(2,'0')+' TITLES';
+    $('crumbView').textContent=activeFilter==='all'?'OVERVIEW':statusLabel(activeFilter).toUpperCase();
+    $('gameGrid').innerHTML=filtered.length?filtered.map(g=>`
+      <article class="game-card" data-id="${escapeHTML(g.id)}" tabindex="0" role="button" aria-label="View ${escapeHTML(g.name)}">
+        <div class="game-cover" style="${cardStyle(g)}">
+          ${g.cover?`<img class="cover-img" src="${escapeHTML(g.cover)}" data-fallback="${escapeHTML(g.coverFallback||'')}" alt="${escapeHTML(g.name)} cover" loading="lazy" onerror="if(this.dataset.fallback && this.src!==this.dataset.fallback){this.src=this.dataset.fallback}else{this.style.display='none';this.nextElementSibling.style.display='block'}" />`:``}
+          <div class="cover-title" style="${g.cover?'display:none;':''}">${escapeHTML(g.name)}</div>
+          <span class="card-status ${statusClass(g.status)}">${statusLabel(g.status)}</span>
+        </div>
+        <div class="game-info"><div class="game-title">${escapeHTML(g.name)}</div><div class="game-sub"><span>${escapeHTML(g.platform||'Platform TBD')}</span><span>${escapeHTML(g.genre||'')}</span></div><div class="game-bottom"><span>◷ ${Number(g.hours)||0}H PLAYED</span><span class="rating">${g.igdbNormallyHours?('IGDB ~'+formatHours(g.igdbNormallyHours)+'H'):g.rating?('★ '+g.rating+'/5'):'—'}</span></div></div>
+      </article>`).join(''):`<div class="empty-state"><div><strong>${query?'No matches in this universe.':'Nothing here yet.'}</strong>${query?'Try another title or platform.':'Add a game or choose a different filter to fill this space.'}</div></div>`;
+    $('gameGrid').querySelectorAll('.game-card').forEach(card=>{card.addEventListener('click',()=>openDetail(card.dataset.id));card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openDetail(card.dataset.id);}});});
+    document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('active',b.dataset.filter===activeFilter));
+  }
+  function renderQueue() {
+    const queue=games.filter(g=>g.status==='next');
+    $('queueList').innerHTML=queue.length?queue.slice(0,4).map((g,i)=>`<div class="queue-item"><div class="queue-thumb" style="${cardStyle(g)}">${g.cover?`<img src="${escapeHTML(g.cover)}" alt="" loading="eager" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.removeAttribute('data-fallback')}else{this.style.display='none'}" data-fallback="${escapeHTML(g.coverFallback||'')}"/>`:``}</div><div class="queue-main"><div class="queue-title">${escapeHTML(g.name)}</div><div class="queue-detail">${escapeHTML(g.platform||'Platform TBD')} · ${escapeHTML(g.genre||'Uncategorised')}</div></div><span class="queue-rank">0${i+1}</span></div>`).join(''):`<div class="empty-state" style="min-height:100px">Your next picks will appear here.</div>`;
+  }
+  function setFilter(filter) {
+    activeFilter=filter; renderGrid();
+    document.querySelectorAll('.nav-btn[data-view],.mobile-bottom button[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===filter));
+  }
+  document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>setFilter(b.dataset.view)));
+  document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>setFilter(b.dataset.filter)));
+  $('clearFilter').addEventListener('click',()=>{ $('searchInput').value=''; setFilter('all'); });
+  $('searchInput').addEventListener('input',renderGrid);
+
+  function openAdd() { selectedId=null; $('gameForm').reset(); $('gameId').value=''; $('gameStatus').value='playing'; $('gameHours').value=0; $('modalTitle').textContent='Add to your library'; $('deleteGame').style.visibility='hidden'; $('gameModal').classList.add('open'); $('gameName').focus(); }
+  function openEdit(id) {
+    const g=games.find(x=>x.id===id); if(!g)return; selectedId=id;
+    $('gameId').value=g.id; $('gameName').value=g.name; $('gameStatus').value=g.status; $('gamePlatform').value=g.platform||''; $('gameHours').value=g.hours||0; $('gameRating').value=g.rating||''; $('gameGenre').value=g.genre||''; $('gameCover').value=g.cover||''; $('gameNotes').value=g.notes||'';
+    $('modalTitle').textContent='Edit game'; $('deleteGame').style.visibility='visible'; $('gameModal').classList.add('open'); $('gameName').focus();
+  }
+  function closeGameModal() { $('gameModal').classList.remove('open'); }
+  $('addGameBtn').addEventListener('click',openAdd); $('closeModal').addEventListener('click',closeGameModal); $('cancelModal').addEventListener('click',closeGameModal);
+  $('gameModal').addEventListener('click',e=>{if(e.target===$('gameModal'))closeGameModal();});
+  $('gameForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    const data={id:selectedId||'g'+Date.now(),name:$('gameName').value.trim(),status:$('gameStatus').value,platform:$('gamePlatform').value.trim(),hours:Number($('gameHours').value)||0,rating:$('gameRating').value?Number($('gameRating').value):'',genre:$('gameGenre').value.trim(),cover:$('gameCover').value.trim(),notes:$('gameNotes').value.trim(),colors:['#527f78','#1b2730']};
+    if(!data.name)return;
+    if(selectedId){ games=games.map(g=>g.id===selectedId?{...g,...data}:g); showToast('Game details updated.'); }
+    else { games.unshift(data); showToast('Added to your library.'); }
+    persist(); closeGameModal(); render();
+    if(!data.steamAppId) { const target=games.find(g=>g.id===data.id); if(target&&!target.igdbNormallyHours) hydrateIgdbTime(target); }
+  });
+  $('deleteGame').addEventListener('click',()=>{if(!selectedId)return;const g=games.find(x=>x.id===selectedId);if(confirm(`Remove ${g?.name||'this game'} from your library?`)){games=games.filter(x=>x.id!==selectedId);persist();closeGameModal();render();showToast('Game removed.');}});
+
+  function openDetail(id) {
+    const g=games.find(x=>x.id===id); if(!g)return; selectedId=id;
+    const detailFallback=g.coverFallback?`,url("${String(g.coverFallback).replace(/"/g,'%22')}")`:'';
+    $('detailCover').style.backgroundImage=(g.coverFallback||g.cover)?`linear-gradient(0deg,rgba(12,16,20,.5),transparent 70%),url("${String(g.coverFallback||g.cover).replace(/"/g,'%22')}")`:`linear-gradient(135deg,${g.colors?.[0]||'#30403e'},${g.colors?.[1]||'#111a20'})`;
+    $('detailTitle').textContent=g.name; $('detailSub').textContent=`${statusLabel(g.status).toUpperCase()}  ·  ${g.platform||'PLATFORM TBD'}  ·  ${g.genre||'GENRE TBD'}  ·  ${g.hours||0} HOURS PLAYED`;
+    const facts=[];
+    if(g.igdbNormallyHours) facts.push(`IGDB NORMAL PLAY ${formatHours(g.igdbNormallyHours)}H${g.igdbSampleCount?` · ${g.igdbSampleCount} SAMPLES`:''}`);
+    if(g.steamReviewLabel) facts.push(`STEAM ${g.steamReviewLabel}${g.steamPositivePct?` · ${g.steamPositivePct}% positive`:''}${g.steamReviewCount?` · ${Number(g.steamReviewCount).toLocaleString()} reviews`:''}`);
+    if(g.metacriticScore) facts.push(`METACRITIC ${g.metacriticScore}/100`);
+    const sourceLinks=[];
+    if(g.steamStoreUrl && /^https:\/\/store\.steampowered\.com\//.test(g.steamStoreUrl)) sourceLinks.push(`<a class="detail-fact" href="${escapeHTML(g.steamStoreUrl)}" target="_blank" rel="noopener">STEAM STORE ↗</a>`);
+    $('detailFacts').innerHTML=facts.map(v=>`<span class="detail-fact">${escapeHTML(v)}</span>`).join('')+sourceLinks.join('');
+    $('detailDescription').textContent=g.desc||'No description has been fetched for this title yet.';
+    $('detailNote').textContent=g.notes?`YOUR NOTE · ${g.notes}`:'';
+    $('detailStatus').textContent=g.status==='completed'?'Move to playing':'Mark completed'; $('detailModal').classList.add('open');
+  }
+  $('detailEdit').addEventListener('click',()=>{const id=selectedId;$('detailModal').classList.remove('open');openEdit(id);});
+  $('detailClose').addEventListener('click',()=>$('detailModal').classList.remove('open'));
+  $('detailModal').addEventListener('click',e=>{if(e.target===$('detailModal'))$('detailModal').classList.remove('open');});
+  $('detailStatus').addEventListener('click',()=>{const g=games.find(x=>x.id===selectedId);if(!g)return;g.status=g.status==='completed'?'playing':'completed';persist();$('detailModal').classList.remove('open');render();showToast(g.status==='completed'?'Marked as completed.':'Moved back to currently playing.');});
+
+  // Steam Store's faceted search endpoint supports pagination; this avoids the old 10-result typeahead cap.
+  async function steamFetch(url) {
+    const response=await fetch(url,{cache:'no-store'});
+    const data=await response.json().catch(()=>({}));
+    if(!response.ok) throw new Error(data.error||`Steam catalogue request failed (${response.status}).`);
+    return data;
+  }
+  async function searchSteam(query,page=0) {
+    return steamFetch(`/api/steam/search?q=${encodeURIComponent(query)}&page=${page}`);
+  }
+  function normalTitle(v) { return String(v||'').toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' '); }
+  function renderSearchResults() {
+    const results=$('searchResults');
+    if(!currentSearchResults.length){results.innerHTML='';return;}
+    const query=normalTitle($('gameSearchInput').value);
+    const ordered=[...currentSearchResults].sort((a,b)=>{
+      const aa=normalTitle(a.name),bb=normalTitle(b.name);
+      const score=x=>x===query?0:x.startsWith(query)?1:x.includes(query)?2:3;
+      return score(aa)-score(bb);
+    });
+    results.innerHTML=ordered.map(item=>{
+      const name=item.name||'Untitled game';
+      const poster=`https://cdn.akamai.steamstatic.com/steam/apps/${item.id}/library_600x900.jpg`;
+      const already=games.find(g=>String(g.steamAppId||'')===String(item.id)||normalTitle(g.name)===normalTitle(name));
+      const detail=item.release_date||'Steam game listing';
+      const review=item.review_summary||'Steam listing';
+      return `<div class="lookup-result" data-app-id="${escapeHTML(item.id)}"><div class="lookup-poster"><img src="${escapeHTML(poster)}" alt="${escapeHTML(name)} cover" loading="lazy" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.removeAttribute('data-fallback')}else{this.style.display='none'}" data-fallback="${escapeHTML(`https://cdn.akamai.steamstatic.com/steam/apps/${item.id}/header.jpg`)}" /></div><div class="lookup-info"><div class="lookup-title">${escapeHTML(name)}</div><div class="lookup-desc">${escapeHTML(detail)}</div><div class="lookup-meta"><span>${escapeHTML(review)}</span>${already?`<span>IN LIBRARY · ${statusLabel(already.status)}</span>`:''}</div></div><div class="lookup-actions"><button data-status="playing">${already?'Set playing':'＋ Playing'}</button><button data-status="next">${already?'Set next':'＋ Next'}</button><button data-status="completed">${already?'Set done':'＋ Done'}</button><button data-status="paused">${already?'Set hold':'＋ Hold'}</button></div></div>`;
+    }).join('');
+    if(searchHasMore) results.insertAdjacentHTML('beforeend','<div class="lookup-more"><button class="secondary-btn" id="loadMoreGames">Load more results ↓</button></div>');
+    results.querySelectorAll('button[data-status]').forEach(button=>button.addEventListener('click',()=>addOrMoveSteamGame(button.closest('.lookup-result').dataset.appId,button.dataset.status,button)));
+    $('loadMoreGames')?.addEventListener('click',loadMoreSteamResults);
+  }
+  async function runGameSearch() {
+    const query=$('gameSearchInput').value.trim();
+    if(query.length<2){$('searchState').textContent='Enter at least two characters to search.';return;}
+    const seq=++searchSequence; searchPage=0; searchHasMore=false; currentSearchResults=[];
+    $('searchState').textContent='Searching the Steam game catalogue…'; $('searchResults').innerHTML='';
+    try {
+      const data=await searchSteam(query,0); if(seq!==searchSequence)return;
+      currentSearchResults=data.items||[]; searchHasMore=Boolean(data.hasMore); searchPage=1;
+      $('searchState').textContent=`Found ${data.total||currentSearchResults.length} Steam game listings. Browse the results or add a non-Steam game manually.`;
+      $('lookupHelper').textContent='Searches the paginated Steam game catalogue, not just its short autocomplete suggestions. For games without a Steam listing, use Add manually.';
+      renderSearchResults();
+    } catch(error) {
+      $('searchState').textContent=`Steam search is unavailable right now. ${error.message} You can still add the game manually.`;
+    }
+  }
+  async function loadMoreSteamResults() {
+    const query=$('gameSearchInput').value.trim(); if(!query||!searchHasMore)return;
+    const button=$('loadMoreGames'); if(button){button.disabled=true;button.textContent='Loading…';}
+    try {
+      const data=await searchSteam(query,searchPage);
+      const seen=new Set(currentSearchResults.map(x=>String(x.id)));
+      currentSearchResults.push(...(data.items||[]).filter(x=>!seen.has(String(x.id))));
+      searchHasMore=Boolean(data.hasMore); searchPage+=1;
+      $('searchState').textContent=`Showing ${currentSearchResults.length} of ${data.total||currentSearchResults.length} Steam results.`;
+      renderSearchResults();
+    } catch(error) { $('searchState').textContent=`Could not load more results: ${error.message}`; if(button){button.disabled=false;button.textContent='Try again';} }
+  }
+  async function getSteamDetails(appId) {
+    const cacheKey=String(appId);
+    if(steamMetadataCache.has(cacheKey)) return steamMetadataCache.get(cacheKey);
+    const request=(async()=>{const data=await steamFetch(`/api/steam/details?id=${encodeURIComponent(appId)}`);return {info:data.info||null,reviewSummary:data.reviews||null};})();
+    steamMetadataCache.set(cacheKey,request);
+    try { const result=await request; steamMetadataCache.set(cacheKey,result); return result; }
+    catch(error) { steamMetadataCache.delete(cacheKey); throw error; }
+  }
+  async function getIgdbTime(name) {
+    const response=await fetch(`/api/igdb/time?q=${encodeURIComponent(name)}`,{cache:'no-store'});
+    const data=await response.json().catch(()=>({}));
+    if(!response.ok) throw new Error(data.error||`IGDB lookup failed (${response.status}).`);
+    return data;
+  }
+  async function hydrateIgdbTime(game) {
+    try {
+      const time=await getIgdbTime(game.name);
+      game.igdbNormallyHours=time.normallyHours||null;
+      game.igdbHastilyHours=time.hastilyHours||null;
+      game.igdbCompletelyHours=time.completelyHours||null;
+      game.igdbSampleCount=time.sampleCount||0;
+      game.igdbSource='IGDB';
+      persist();render();
+    } catch(error) { console.info(`IGDB estimate unavailable for ${game.name}:`,error.message); }
+  }
+
+  async function addOrMoveSteamGame(appId,status,button) {
+    const item=currentSearchResults.find(x=>String(x.id)===String(appId)); if(!item)return;
+    const existing=games.find(g=>String(g.steamAppId||'')===String(appId))||games.find(g=>normalTitle(g.name)===normalTitle(item.name));
+    if(existing){existing.status=status;persist();render();renderSearchResults();showToast(`${existing.name} updated in your library.`);return;}
+    button.disabled=true; const original=button.textContent; button.textContent='Adding…';
+    try {
+      const {info,reviewSummary}=await getSteamDetails(appId);
+      const desc=info?.short_description?new DOMParser().parseFromString(info.short_description,'text/html').body.textContent.trim():'';
+      const genres=(info?.genres||[]).map(x=>x.description).filter(Boolean).slice(0,3).join(' / ');
+      const platforms=info?.platforms||{}; const platform=platforms.windows||platforms.mac||platforms.linux?'PC':'';
+      const positive=Number(reviewSummary?.total_positive)||0,negative=Number(reviewSummary?.total_negative)||0,total=positive+negative;
+      const header=safeImage(info?.header_image)||safeImage(item.tiny_image)||`https://cdn.akamai.steamstatic.com/steam/apps/${appId}/header.jpg`;
+      const poster=`https://cdn.akamai.steamstatic.com/steam/apps/${appId}/library_600x900.jpg`;
+      const game={id:'steam-'+appId,name:info?.name||item.name,status,platform,hours:0,rating:'',genre:genres,cover:poster,coverFallback:header,notes:'',desc:desc||'Description not available from the Steam store listing.',colors:['#527f78','#1b2730'],steamAppId:String(appId),steamStoreUrl:`https://store.steampowered.com/app/${appId}/`,steamReviewLabel:reviewSummary?.review_score_desc||'',steamReviewCount:Number(reviewSummary?.total_reviews)||total,steamPositivePct:total?Math.round(positive/total*100):null,metacriticScore:info?.metacritic?.score||null};
+      games.unshift(game);persist();render();renderSearchResults();showToast(`${game.name} added to ${statusLabel(status).toLowerCase()}.`); hydrateIgdbTime(game);
+    } catch(err) { showToast('Steam details could not load. Try again or add the game manually.'); }
+    finally {button.disabled=false;button.textContent=original;}
+  }
+
+  function openSearchModal() { $('searchModal').classList.add('open'); $('gameSearchInput').focus(); }
+  function closeSearchModal() { $('searchModal').classList.remove('open'); }
+  $('searchGamesBtn').addEventListener('click',openSearchModal); $('closeSearchModal').addEventListener('click',closeSearchModal);
+  $('searchModal').addEventListener('click',e=>{if(e.target===$('searchModal'))closeSearchModal();});
+  $('runGameSearch').addEventListener('click',runGameSearch);
+  $('gameSearchInput').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();runGameSearch();}});
+  $('searchManualAdd').addEventListener('click',()=>{closeSearchModal();openAdd();});
+
+  async function updateIgdbConnection() {
+    const state=$('igdbConnectionState');
+    try { const response=await fetch('/api/health',{cache:'no-store'}); const data=await response.json(); state.textContent=data.igdbConfigured?'CONFIGURED':'NOT CONFIGURED'; state.classList.toggle('connected',Boolean(data.igdbConfigured)); const jsonState=$('jsonStorageState'); if(jsonState){jsonState.textContent=data.jsonStorageConfigured?'CONNECTED':'NOT CONFIGURED';jsonState.classList.toggle('connected',Boolean(data.jsonStorageConfigured));} } catch (_) { state.textContent='SERVER OFFLINE'; }
+  }
+  $('dataSettingsBtn').addEventListener('click',()=>{$('settingsModal').classList.add('open');updateIgdbConnection();});
+  $('closeSettingsModal').addEventListener('click',()=>$('settingsModal').classList.remove('open'));
+  $('settingsModal').addEventListener('click',e=>{if(e.target===$('settingsModal'))$('settingsModal').classList.remove('open');});
+
+  $('unlockEditing').addEventListener('click', async () => {
+    const key = $('editKeyInput').value.trim();
+    if (!key) { showToast('Enter your PLAYSTATE edit key first.'); return; }
+    sessionStorage.setItem('playstate-edit-key', key);
+    $('editKeyInput').value = '';
+    if (!cloudReady) await loadCloudLibrary();
+    const saved = await saveCloudLibrary();
+    if (saved) {
+      $('jsonStorageHelp').textContent = 'Editing unlocked for this browser session. Changes will now be committed to data/library.json.';
+      showToast('Editing unlocked.');
+    } else {
+      sessionStorage.removeItem('playstate-edit-key');
+      showToast('Could not unlock editing. Check your edit key.');
+    }
+  });
+  $('reloadCloudLibrary').addEventListener('click', async () => { await loadCloudLibrary(); showToast(cloudReady ? 'Shared library reloaded.' : 'Could not load shared library.'); });
+
+  function exportLibrary() {
+    const blob=new Blob([JSON.stringify({app:'PLAYSTATE',version:2,exportedAt:new Date().toISOString(),games},null,2)],{type:'application/json'});
+    const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='playstate-library.json';a.click();URL.revokeObjectURL(url);showToast('Your library export is ready.');
+  }
+  $('exportBtn').addEventListener('click',exportLibrary); $('exportTop').addEventListener('click',exportLibrary);
+  $('importBtn').addEventListener('click',()=>$('importFile').click());
+  $('importFile').addEventListener('change',async e=>{
+    const file=e.target.files?.[0];if(!file)return;
+    try { const parsed=JSON.parse(await file.text());const incoming=Array.isArray(parsed)?parsed:parsed.games;if(!Array.isArray(incoming))throw new Error('Invalid file');
+      const cleaned=incoming.filter(g=>g&&typeof g.name==='string'&&g.name.trim()).map((g,i)=>{const item={...g,id:String(g.id||('import'+Date.now()+i)),status:['playing','next','completed','paused'].includes(g.status)?g.status:'next',hours:Number(g.hours)||0};delete item.progress;delete item.hltbId;delete item.hltbUrl;delete item.runtimeSource;delete item.mainStoryHours;delete item.mainExtraHours;delete item.completionistHours;return item;});
+      if(!cleaned.length)throw new Error('No games found');
+      if(confirm(`Import ${cleaned.length} games? This will replace your current library.`)){games=cleaned;persist();render();showToast('Library imported successfully.');}
+    } catch(err) { showToast('Could not read that library file.'); }
+    e.target.value='';
+  });
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeGameModal();$('detailModal').classList.remove('open');closeSearchModal();$('settingsModal').classList.remove('open');}if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();$('searchInput').focus();}});
+  render();
+  updateIgdbConnection();
+  loadCloudLibrary();
+  // Seed entries are only the six titles requested. Store metadata is fetched live; no personal hours or ratings are fabricated.
+  async function hydrateSeedLibrary() {
+    for (const game of games.filter(g => g.steamAppId)) {
+      try {
+        const {info,reviewSummary}=await getSteamDetails(game.steamAppId);
+        if(info) {
+          game.name=info.name||game.name;
+          game.desc=info.short_description?new DOMParser().parseFromString(info.short_description,'text/html').body.textContent.trim():game.desc;
+          game.genre=(info.genres||[]).map(x=>x.description).slice(0,3).join(' / ');
+          game.coverFallback=safeImage(info.header_image)||game.coverFallback;
+          game.cover=`https://cdn.akamai.steamstatic.com/steam/apps/${game.steamAppId}/library_600x900.jpg`;
+        }
+        if(reviewSummary) {
+          const pos=Number(reviewSummary.total_positive)||0,neg=Number(reviewSummary.total_negative)||0,total=pos+neg;
+          game.steamReviewLabel=reviewSummary.review_score_desc||''; game.steamReviewCount=total; game.steamPositivePct=total?Math.round(pos/total*100):null;
+        }
+        persist();render();
+      } catch(error) { console.warn(`Steam metadata unavailable for ${game.name}:`,error.message); }
+      if(!game.igdbNormallyHours) await hydrateIgdbTime(game);
+    }
+  }
+  hydrateSeedLibrary();
+})();
+</script>
+</body>
+</html>

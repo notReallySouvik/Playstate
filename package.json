@@ -1,0 +1,12 @@
+{
+  "name": "playstate-game-library",
+  "version": "2.2.0",
+  "private": true,
+  "description": "PLAYSTATE gaming library, deployed as static assets and Vercel serverless API functions",
+  "scripts": {
+    "start": "node server.js",
+    "vercel:dev": "vercel dev"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {}
+}
