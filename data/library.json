@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-247430",
+      "name": "Hitman: Contracts",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/247430/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247430/header.jpg?t=1744238518",
+      "notes": "",
+      "desc": "Enter the world of a HITMAN - a world of crime, sin and greed. Delve into the mind of Agent 47 and encounter his greatest adversaries, completing the work that made him so brutally efficient and shaped him as an assassin. Eliminate your targets by any means necessary. There are no rules... only the contract, signed in blood.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "247430",
+      "steamStoreUrl": "https://store.steampowered.com/app/247430/",
+      "steamReviewLabel": "Very Positive",
+      "steamReviewCount": 3765,
+      "steamPositivePct": 87,
+      "metacriticScore": null
+    },
+    {
       "id": "steam-6860",
       "name": "Hitman: Blood Money",
       "status": "completed",
@@ -673,5 +696,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-12T21:01:26.138Z"
+  "updatedAt": "2026-12-12T21:01:27.932Z"
 }
