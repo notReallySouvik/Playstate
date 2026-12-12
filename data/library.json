@@ -105,19 +105,6 @@
       "metacriticScore": 79
     },
     {
-      "id": "steam-2322010",
-      "name": "God of War Ragnarök",
-      "status": "playing",
-      "steamAppId": "2322010",
-      "steamStoreUrl": "https://store.steampowered.com/app/2322010/",
-      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2322010/library_600x900.jpg",
-      "coverFallback": "https://cdn.akamai.steamstatic.com/steam/apps/2322010/header.jpg",
-      "hours": 0,
-      "rating": "",
-      "notes": "",
-      "desc": ""
-    },
-    {
       "id": "steam-870780",
       "name": "Control",
       "status": "playing",
@@ -131,5 +118,5 @@
       "desc": ""
     }
   ],
-  "updatedAt": "2026-12-12T20:20:09.983Z"
+  "updatedAt": "2026-12-12T20:20:17.682Z"
 }
