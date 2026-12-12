@@ -6,6 +6,34 @@
   },
   "games": [
     {
+      "id": "steam-870780",
+      "name": "CONTROL Ultimate Edition",
+      "status": "playing",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / Adventure",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/870780/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/ec621653454cdad232187af4eb79f23c05aceca5/header.jpg?t=1781607969",
+      "notes": "",
+      "desc": "Winner of over 80 awards, CONTROL is a visually stunning third-person action-adventure that will keep you on the edge of your seat.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "870780",
+      "steamStoreUrl": "https://store.steampowered.com/app/870780/",
+      "steamReviewLabel": "Very Positive",
+      "steamReviewCount": 67848,
+      "steamPositivePct": 86,
+      "metacriticScore": 85,
+      "igdbNormallyHours": 31.4,
+      "igdbHastilyHours": 15.7,
+      "igdbCompletelyHours": 48.3,
+      "igdbSampleCount": 10,
+      "igdbSource": "IGDB"
+    },
+    {
       "id": "steam-2322010",
       "name": "God of War Ragnarök",
       "status": "playing",
@@ -161,5 +189,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-12T20:21:23.089Z"
+  "updatedAt": "2026-12-12T20:21:34.312Z"
 }
