@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-1659040",
+      "name": "HITMAN World of Assassination",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / Adventure",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1659040/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/a5296d01885f78286a5dea976a039f4b3bc45cf9/header_alt_assets_17.jpg?t=1796219082",
+      "notes": "",
+      "desc": "Enter the world of the ultimate assassin. HITMAN World of Assassination delivers the definitive stealth action experience, putting you in the shoes of Agent 47, a master assassin. Explore immersive locations, uncover hidden secrets, and eliminate targets with complete freedom of approach.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "1659040",
+      "steamStoreUrl": "https://store.steampowered.com/app/1659040/",
+      "steamReviewLabel": "Very Positive",
+      "steamReviewCount": 73233,
+      "steamPositivePct": 88,
+      "metacriticScore": 87
+    },
+    {
       "id": "steam-203140",
       "name": "Hitman: Absolution™",
       "status": "completed",
@@ -622,5 +645,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-12T21:01:20.582Z"
+  "updatedAt": "2026-12-12T21:01:22.541Z"
 }
