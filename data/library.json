@@ -6,6 +6,34 @@
   },
   "games": [
     {
+      "id": "steam-1245620",
+      "name": "ELDEN RING",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / RPG",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+      "notes": "",
+      "desc": "THE CRITICALLY ACCLAIMED FANTASY ACTION RPG. Rise, Tarnished, and be guided by grace to brandish the power of the Elden Ring and become an Elden Lord in the Lands Between.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "1245620",
+      "steamStoreUrl": "https://store.steampowered.com/app/1245620/",
+      "steamReviewLabel": "Very Positive",
+      "steamReviewCount": 1173796,
+      "steamPositivePct": 93,
+      "metacriticScore": 94,
+      "igdbNormallyHours": 115,
+      "igdbHastilyHours": 43.6,
+      "igdbCompletelyHours": 173.3,
+      "igdbSampleCount": 29,
+      "igdbSource": "IGDB"
+    },
+    {
       "id": "g1797106628596",
       "name": "Prototype 2",
       "status": "completed",
@@ -103,5 +131,5 @@
       "desc": ""
     }
   ],
-  "updatedAt": "2026-12-12T20:18:07.961Z"
+  "updatedAt": "2026-12-12T20:18:26.258Z"
 }
