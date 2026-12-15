@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-1262560",
+      "name": "Need for Speed™ Most Wanted",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / Adventure / Racing",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1262560/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262560/header.jpg?t=1777484382",
+      "notes": "",
+      "desc": "The open-world action in Need for Speed Most Wanted gives you the freedom to drive your way. Hit jumps and shortcuts, switch cars, lie low or head for terrain that plays to your vehicle’s unique strengths. Fight your way past cops and rivals using skill, high-end car tech and tons of nitrous.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "1262560",
+      "steamStoreUrl": "https://store.steampowered.com/app/1262560/",
+      "steamReviewLabel": "Mostly Positive",
+      "steamReviewCount": 28871,
+      "steamPositivePct": 77,
+      "metacriticScore": 78
+    },
+    {
       "id": "steam-1583230",
       "name": "High On Life",
       "status": "next",
@@ -971,5 +994,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-15T07:09:11.697Z"
+  "updatedAt": "2026-12-15T07:09:59.643Z"
 }
