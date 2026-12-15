@@ -310,8 +310,8 @@
       "name": "DARK SOULS™: REMASTERED",
       "status": "completed",
       "platform": "PC",
-      "hours": 0,
-      "rating": "",
+      "hours": 68,
+      "rating": 5,
       "genre": "Action",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/570940/library_600x900.jpg",
       "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/header.jpg?t=1778518110",
@@ -1103,5 +1103,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-15T18:50:08.839Z"
+  "updatedAt": "2026-12-15T18:50:47.896Z"
 }
