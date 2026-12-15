@@ -91,8 +91,8 @@
       "name": "A Memoir Blue",
       "status": "completed",
       "platform": "PC",
-      "hours": 0,
-      "rating": "",
+      "hours": 1,
+      "rating": 5,
       "genre": "Adventure / Casual / Indie",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1497450/library_600x900.jpg",
       "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497450/header.jpg?t=1763720738",
@@ -1103,5 +1103,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-15T18:49:24.966Z"
+  "updatedAt": "2026-12-15T18:49:47.411Z"
 }
