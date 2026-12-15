@@ -6,6 +6,21 @@
   },
   "games": [
     {
+      "id": "g1797360434880",
+      "name": "God of War III",
+      "status": "completed",
+      "platform": "PSP",
+      "hours": 22,
+      "rating": 5,
+      "genre": "Action / Adventure / RPG",
+      "cover": "https://ankergames.net/uploads/poster/10-2026/ZAUl37s9h8.webp",
+      "notes": "",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ]
+    },
+    {
       "id": "g1797318878587",
       "name": "God of War Collection",
       "status": "completed",
@@ -1083,5 +1098,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-15T18:45:47.582Z"
+  "updatedAt": "2026-12-15T18:47:17.017Z"
 }
