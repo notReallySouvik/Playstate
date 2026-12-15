@@ -6,6 +6,21 @@
   },
   "games": [
     {
+      "id": "g1797318878587",
+      "name": "God of War Collection",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": 5,
+      "genre": "Action / Adventure / RPG",
+      "cover": "https://ankergames.net/uploads/poster/12-2026/GECKConPAt.webp",
+      "notes": "",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ]
+    },
+    {
       "id": "steam-8850",
       "name": "BioShock® 2",
       "status": "completed",
@@ -1068,5 +1083,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-15T07:11:16.336Z"
+  "updatedAt": "2026-12-15T07:14:40.333Z"
 }
