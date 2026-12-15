@@ -570,8 +570,8 @@
       "name": "Just Cause",
       "status": "completed",
       "platform": "PC",
-      "hours": 0,
-      "rating": "",
+      "hours": 30,
+      "rating": 5,
       "genre": "Action",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/6880/library_600x900.jpg",
       "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6880/header.jpg?t=1796387729",
@@ -1103,5 +1103,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-15T18:54:28.707Z"
+  "updatedAt": "2026-12-15T18:54:50.170Z"
 }
