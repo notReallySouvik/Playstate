@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-225540",
+      "name": "Just Cause™ 3",
+      "status": "next",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / Adventure",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/225540/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/225540/header.jpg?t=1796387858",
+      "notes": "",
+      "desc": "With over 1000 km² of complete freedom from sky to seabed, Rico Rodriguez returns to unleash chaos in the most creative and explosive ways imaginable.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "225540",
+      "steamStoreUrl": "https://store.steampowered.com/app/225540/",
+      "steamReviewLabel": "Very Positive",
+      "steamReviewCount": 128985,
+      "steamPositivePct": 84,
+      "metacriticScore": 74
+    },
+    {
       "id": "steam-374320",
       "name": "DARK SOULS™ III",
       "status": "next",
@@ -887,5 +910,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-15T06:49:32.059Z"
+  "updatedAt": "2026-12-15T06:49:47.255Z"
 }
