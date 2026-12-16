@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-2661300",
+      "name": "Grounded 2",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / Adventure / Early Access",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2661300/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2661300/91c758b9591805d15b26d9fa185a8b9ebab0a334/header.jpg?t=1792539149",
+      "notes": "",
+      "desc": "Shrunk again, but the world is much larger. In this open-world, single-player or co-op survival adventure, craft weapons and armor, build your base, and traverse the playground on your buggy. But something else is out there—and it hasn’t forgotten you.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "2661300",
+      "steamStoreUrl": "https://store.steampowered.com/app/2661300/",
+      "steamReviewLabel": "Very Positive",
+      "steamReviewCount": 26593,
+      "steamPositivePct": 82,
+      "metacriticScore": null
+    },
+    {
       "id": "steam-3247750",
       "name": "Mycopunk",
       "status": "completed",
@@ -1266,5 +1289,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-16T15:27:34.090Z"
+  "updatedAt": "2026-12-16T15:27:50.618Z"
 }
