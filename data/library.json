@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-1288900",
+      "name": "Title_Pending",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Adventure / Indie",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1288900/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1288900/header.jpg?t=1706223452",
+      "notes": "",
+      "desc": "Congratulations! You've been hired by an up and coming Game Development Studio to play-test their New Game (which as of now does not have a title). Not only that, you'll get to talk with the Lead Developer of the project, Matthew Stanton, who will give insight on his team's creative process.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "1288900",
+      "steamStoreUrl": "https://store.steampowered.com/app/1288900/",
+      "steamReviewLabel": "Very Positive",
+      "steamReviewCount": 447,
+      "steamPositivePct": 96,
+      "metacriticScore": null
+    },
+    {
       "id": "g1797436752213",
       "name": "Transformers",
       "status": "completed",
@@ -1472,5 +1495,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-16T15:59:13.685Z"
+  "updatedAt": "2026-12-16T16:02:39.988Z"
 }
