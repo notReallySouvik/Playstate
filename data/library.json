@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-2620",
+      "name": "Call of Duty® (2003)",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2620/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2620/header.jpg?t=1731699308",
+      "notes": "",
+      "desc": "Call of Duty® delivers the gritty realism and cinematic intensity of World War II's epic battlefield moments like never before.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "2620",
+      "steamStoreUrl": "https://store.steampowered.com/app/2620/",
+      "steamReviewLabel": "Very Positive",
+      "steamReviewCount": 8025,
+      "steamPositivePct": 95,
+      "metacriticScore": 91
+    },
+    {
       "id": "g1797437616890",
       "name": "Jurassic Park: Operation Genesis",
       "status": "completed",
@@ -1548,5 +1571,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-16T16:13:40.758Z"
+  "updatedAt": "2026-12-16T16:19:34.341Z"
 }
