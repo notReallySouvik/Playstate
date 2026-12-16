@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-280160",
+      "name": "Aragami",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / Adventure / Indie",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/280160/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/280160/header.jpg?t=1776370640",
+      "notes": "",
+      "desc": "Aragami is a third person stealth game that casts you as an undead assassin with the power to control the shadows. Teleport to any shadow, become invisible, materialize weapons or even summon a shadow dragon to infiltrate the enemy ranks and dispose of your targets.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "280160",
+      "steamStoreUrl": "https://store.steampowered.com/app/280160/",
+      "steamReviewLabel": "Very Positive",
+      "steamReviewCount": 13019,
+      "steamPositivePct": 90,
+      "metacriticScore": 71
+    },
+    {
       "id": "steam-238320",
       "name": "Outlast",
       "status": "completed",
@@ -1187,5 +1210,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-16T15:22:36.002Z"
+  "updatedAt": "2026-12-16T15:23:13.312Z"
 }
