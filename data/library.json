@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-3357650",
+      "name": "PRAGMATA",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / Adventure",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/3357650/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
+      "notes": "",
+      "desc": "Pragmata is a unique, sci-fi action-adventure game from Capcom. Follow Hugh, a member of an ill-fated investigation team, and Diana, a young android, as they navigate a lunar facility taken over by rogue AI in search of a way to Earth.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "3357650",
+      "steamStoreUrl": "https://store.steampowered.com/app/3357650/",
+      "steamReviewLabel": "Overwhelmingly Positive",
+      "steamReviewCount": 61721,
+      "steamPositivePct": 97,
+      "metacriticScore": null
+    },
+    {
       "id": "steam-1989270",
       "name": "Slay the Princess — The Pristine Cut",
       "status": "completed",
@@ -1317,5 +1340,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-16T15:31:15.525Z"
+  "updatedAt": "2026-12-16T15:33:32.002Z"
 }
