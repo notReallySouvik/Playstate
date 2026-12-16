@@ -10,7 +10,7 @@
       "name": "Aragami 2",
       "status": "completed",
       "platform": "PC",
-      "hours": 15,
+      "hours": 30,
       "rating": 3,
       "genre": "Action / Indie",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1158370/library_600x900.jpg",
@@ -1243,5 +1243,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-16T15:23:59.400Z"
+  "updatedAt": "2026-12-16T15:24:21.112Z"
 }
