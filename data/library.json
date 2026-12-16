@@ -38,8 +38,8 @@
       "name": "Aragami",
       "status": "completed",
       "platform": "PC",
-      "hours": 0,
-      "rating": "",
+      "hours": 10,
+      "rating": 5,
       "genre": "Action / Adventure / Indie",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/280160/library_600x900.jpg",
       "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/280160/header.jpg?t=1776370640",
@@ -1243,5 +1243,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-16T15:23:18.472Z"
+  "updatedAt": "2026-12-16T15:23:34.767Z"
 }
