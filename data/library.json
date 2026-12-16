@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-3247750",
+      "name": "Mycopunk",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / Indie",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/3247750/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247750/67b1dc819a93d4e855b213b518f25a9700f46434/header.jpg?t=1793358365",
+      "notes": "",
+      "desc": "Cut through fungal aliens in this hyper-customizable, mission based looter shooter. Hundreds of hand-crafted upgrades, 4-player co-op, and a little roach man. What’s not to love?",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "3247750",
+      "steamStoreUrl": "https://store.steampowered.com/app/3247750/",
+      "steamReviewLabel": "Very Positive",
+      "steamReviewCount": 6473,
+      "steamPositivePct": 89,
+      "metacriticScore": null
+    },
+    {
       "id": "steam-1158370",
       "name": "Aragami 2",
       "status": "completed",
@@ -1243,5 +1266,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-16T15:24:31.729Z"
+  "updatedAt": "2026-12-16T15:27:34.090Z"
 }
