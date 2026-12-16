@@ -29,29 +29,6 @@
       "metacriticScore": null
     },
     {
-      "id": "steam-5792380",
-      "name": "Iron Mandate: Breach of Contract",
-      "status": "completed",
-      "platform": "PC",
-      "hours": 0,
-      "rating": "",
-      "genre": "Action / Indie / Early Access",
-      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/5792380/library_600x900.jpg",
-      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792380/9a5b755fb52cb64dd354c145bfdc68b59c1cf256/header.jpg?t=1797312706",
-      "notes": "",
-      "desc": "2197. The world is owned by its creditors, and the Mandate's best enforcer just refused an order. Fight through New Meridian in an isometric action game in the spirit of the 90s classics: a 13-mission story, nine weapons, chain reactions, alarms and walking tanks, and online co-op.",
-      "colors": [
-        "#527f78",
-        "#1b2730"
-      ],
-      "steamAppId": "5792380",
-      "steamStoreUrl": "https://store.steampowered.com/app/5792380/",
-      "steamReviewLabel": "No user reviews",
-      "steamReviewCount": 0,
-      "steamPositivePct": null,
-      "metacriticScore": null
-    },
-    {
       "id": "steam-1989270",
       "name": "Slay the Princess — The Pristine Cut",
       "status": "completed",
@@ -1363,5 +1340,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-16T15:30:31.366Z"
+  "updatedAt": "2026-12-16T15:30:42.589Z"
 }
