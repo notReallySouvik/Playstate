@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-238320",
+      "name": "Outlast",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / Adventure / Indie",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/238320/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/header.jpg?t=1666817106",
+      "notes": "",
+      "desc": "Hell is an experiment you can't survive in Outlast, a first-person survival horror game developed by veterans of some of the biggest game franchises in history. As investigative journalist Miles Upshur, explore Mount Massive Asylum and try to survive long enough to discover its terrible secret... if you dare.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "238320",
+      "steamStoreUrl": "https://store.steampowered.com/app/238320/",
+      "steamReviewLabel": "Overwhelmingly Positive",
+      "steamReviewCount": 142860,
+      "steamPositivePct": 96,
+      "metacriticScore": 80
+    },
+    {
       "id": "steam-1703340",
       "name": "The Stanley Parable: Ultra Deluxe",
       "status": "completed",
@@ -1159,5 +1182,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-16T15:19:50.185Z"
+  "updatedAt": "2026-12-16T15:21:18.063Z"
 }
