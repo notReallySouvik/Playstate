@@ -6,6 +6,21 @@
   },
   "games": [
     {
+      "id": "g1797437616890",
+      "name": "Jurassic Park: Operation Genesis",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 100,
+      "rating": 5,
+      "genre": "Adventure / Casual",
+      "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSaPQb2dsKrzMxLPEeu47BA-5Lcb4S3mvrDSd0AGI5KrHyozSQE8EWUxvx&s=10",
+      "notes": "",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ]
+    },
+    {
       "id": "steam-1328840",
       "name": "Lost in Play",
       "status": "completed",
@@ -1528,5 +1543,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-16T16:04:24.649Z"
+  "updatedAt": "2026-12-16T16:13:38.414Z"
 }
