@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-1989270",
+      "name": "Slay the Princess — The Pristine Cut",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Adventure / Indie / RPG",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1989270/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1989270/74a54248cfec29144de5e867a333c30e6d62801d/header.jpg?t=1791026492",
+      "notes": "",
+      "desc": "You're here to slay the princess. Don't believe her lies.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "1989270",
+      "steamStoreUrl": "https://store.steampowered.com/app/1989270/",
+      "steamReviewLabel": "Overwhelmingly Positive",
+      "steamReviewCount": 36346,
+      "steamPositivePct": 97,
+      "metacriticScore": 90
+    },
+    {
       "id": "steam-2661300",
       "name": "Grounded 2",
       "status": "completed",
@@ -1289,5 +1312,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-16T15:27:50.618Z"
+  "updatedAt": "2026-12-16T15:28:33.087Z"
 }
