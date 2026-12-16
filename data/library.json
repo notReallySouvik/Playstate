@@ -6,6 +6,34 @@
   },
   "games": [
     {
+      "id": "steam-1449690",
+      "name": "The Walking Dead: The Telltale Definitive Series",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Adventure",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1449690/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg?t=1760651835",
+      "notes": "",
+      "desc": "The Walking Dead: The Telltale Definitive Series contains all 4 Seasons, 400 Days, and The Walking Dead: Michonne, which includes over 50 hours of gameplay across 23 unique episodes.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "1449690",
+      "steamStoreUrl": "https://store.steampowered.com/app/1449690/",
+      "steamReviewLabel": "Overwhelmingly Positive",
+      "steamReviewCount": 50586,
+      "steamPositivePct": 96,
+      "metacriticScore": null,
+      "igdbNormallyHours": 49,
+      "igdbHastilyHours": null,
+      "igdbCompletelyHours": null,
+      "igdbSampleCount": 2,
+      "igdbSource": "IGDB"
+    },
+    {
       "id": "g1797360434880",
       "name": "God of War III",
       "status": "completed",
@@ -1103,5 +1131,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-16T15:15:57.904Z"
+  "updatedAt": "2026-12-16T15:16:01.020Z"
 }
