@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-2630",
+      "name": "Call of Duty® 2",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2630/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630/header.jpg?t=1780962161",
+      "notes": "",
+      "desc": "Call of Duty® 2 redefines the cinematic intensity and chaos of battle as seen through the eyes of ordinary soldiers fighting together in epic WWII conflicts. The sequel to 2003's Call of Duty, winner of over 80 Game of the Year awards, Call of Duty 2 offers more immense, more intense, more realistic battles than ever before, thanks to...",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "2630",
+      "steamStoreUrl": "https://store.steampowered.com/app/2630/",
+      "steamReviewLabel": "Very Positive",
+      "steamReviewCount": 11826,
+      "steamPositivePct": 94,
+      "metacriticScore": 86
+    },
+    {
       "id": "steam-2620",
       "name": "Call of Duty® (2003)",
       "status": "completed",
@@ -1571,5 +1594,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-16T16:19:34.341Z"
+  "updatedAt": "2026-12-16T16:19:38.135Z"
 }
