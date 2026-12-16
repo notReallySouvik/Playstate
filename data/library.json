@@ -26,7 +26,12 @@
       "steamReviewLabel": "Overwhelmingly Positive",
       "steamReviewCount": 142860,
       "steamPositivePct": 96,
-      "metacriticScore": 80
+      "metacriticScore": 80,
+      "igdbNormallyHours": 6,
+      "igdbHastilyHours": 4.6,
+      "igdbCompletelyHours": 3.5,
+      "igdbSampleCount": 12,
+      "igdbSource": "IGDB"
     },
     {
       "id": "steam-1703340",
@@ -1182,5 +1187,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-16T15:21:18.063Z"
+  "updatedAt": "2026-12-16T15:21:20.524Z"
 }
