@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-1088850",
+      "name": "Marvel's Guardians of the Galaxy",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action / Adventure",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1088850/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/bdbf8be37e665ba0e6f44111e3665d280f13ed16/header.jpg?t=1780588517",
+      "notes": "",
+      "desc": "Fire up a wild ride across the cosmos with a fresh take on Marvel’s Guardians of the Galaxy. In this action-adventure game, you are Star-Lord leading the unpredictable Guardians from one explosion of chaos to the next. You got this. Probably.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "1088850",
+      "steamStoreUrl": "https://store.steampowered.com/app/1088850/",
+      "steamReviewLabel": "Very Positive",
+      "steamReviewCount": 46005,
+      "steamPositivePct": 94,
+      "metacriticScore": 78
+    },
+    {
       "id": "steam-2630",
       "name": "Call of Duty® 2",
       "status": "completed",
@@ -1594,5 +1617,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-17T04:35:49.681Z"
+  "updatedAt": "2026-12-17T04:36:07.801Z"
 }
