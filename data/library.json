@@ -10,8 +10,8 @@
       "name": "BOMBANANA!",
       "status": "completed",
       "platform": "PC",
-      "hours": 0,
-      "rating": "",
+      "hours": 2,
+      "rating": 5,
       "genre": "Casual / Indie",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/4656000/library_600x900.jpg",
       "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/46431254aec3bb459f3b427b691e5609a69f2328/header_alt_assets_1.jpg?t=1797532774",
@@ -1645,5 +1645,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-18T08:13:26.430Z"
+  "updatedAt": "2026-12-18T08:13:39.621Z"
 }
