@@ -61,8 +61,8 @@
       "name": "Call of Duty® 2",
       "status": "completed",
       "platform": "PC",
-      "hours": 0,
-      "rating": "",
+      "hours": 10,
+      "rating": 4,
       "genre": "Action",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2630/library_600x900.jpg",
       "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2630/header.jpg?t=1780962161",
@@ -1645,5 +1645,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-18T08:12:34.648Z"
+  "updatedAt": "2026-12-18T08:13:12.676Z"
 }
