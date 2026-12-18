@@ -338,8 +338,8 @@
       "name": "Slay the Princess — The Pristine Cut",
       "status": "completed",
       "platform": "PC",
-      "hours": 0,
-      "rating": "",
+      "hours": 10,
+      "rating": 5,
       "genre": "Adventure / Indie / RPG",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1989270/library_600x900.jpg",
       "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1989270/74a54248cfec29144de5e867a333c30e6d62801d/header.jpg?t=1791026492",
@@ -1645,5 +1645,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-18T08:07:39.607Z"
+  "updatedAt": "2026-12-18T08:07:57.514Z"
 }
