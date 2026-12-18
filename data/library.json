@@ -127,8 +127,8 @@
       "name": "Lost in Play",
       "status": "completed",
       "platform": "PC",
-      "hours": 0,
-      "rating": "",
+      "hours": 7,
+      "rating": 5,
       "genre": "Adventure / Indie",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1328840/library_600x900.jpg",
       "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328840/header.jpg?t=1796927510",
@@ -1645,5 +1645,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-18T08:12:03.479Z"
+  "updatedAt": "2026-12-18T08:12:14.789Z"
 }
