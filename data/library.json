@@ -33,8 +33,8 @@
       "name": "Marvel's Guardians of the Galaxy",
       "status": "completed",
       "platform": "PC",
-      "hours": 0,
-      "rating": "",
+      "hours": 23,
+      "rating": 5,
       "genre": "Action / Adventure",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1088850/library_600x900.jpg",
       "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/bdbf8be37e665ba0e6f44111e3665d280f13ed16/header.jpg?t=1780588517",
@@ -1645,5 +1645,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-18T08:13:12.676Z"
+  "updatedAt": "2026-12-18T08:13:26.430Z"
 }
