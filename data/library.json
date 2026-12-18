@@ -366,8 +366,8 @@
       "name": "Grounded 2",
       "status": "completed",
       "platform": "PC",
-      "hours": 0,
-      "rating": "",
+      "hours": 30,
+      "rating": 4,
       "genre": "Action / Adventure / Early Access",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2661300/library_600x900.jpg",
       "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2661300/91c758b9591805d15b26d9fa185a8b9ebab0a334/header.jpg?t=1792539149",
@@ -1645,5 +1645,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-18T08:07:26.020Z"
+  "updatedAt": "2026-12-18T08:07:39.607Z"
 }
