@@ -6,6 +6,21 @@
   },
   "games": [
     {
+      "id": "g1797781284105",
+      "name": "X-Men Origins: Wolverine",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 20,
+      "rating": 5,
+      "genre": "Action, Adventure, Fighting",
+      "cover": "https://www.imdb.com/title/tt1334106/",
+      "notes": "",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ]
+    },
+    {
       "id": "g1797780986124",
       "name": "Deadpool",
       "status": "completed",
@@ -1665,5 +1680,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-20T15:36:31.119Z"
+  "updatedAt": "2026-12-20T15:41:26.062Z"
 }
