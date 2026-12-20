@@ -18,7 +18,12 @@
       "colors": [
         "#527f78",
         "#1b2730"
-      ]
+      ],
+      "igdbNormallyHours": 7.6,
+      "igdbHastilyHours": 7,
+      "igdbCompletelyHours": 14,
+      "igdbSampleCount": 4,
+      "igdbSource": "IGDB"
     },
     {
       "id": "steam-4656000",
@@ -1660,5 +1665,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-20T15:36:28.818Z"
+  "updatedAt": "2026-12-20T15:36:31.119Z"
 }
