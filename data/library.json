@@ -6,6 +6,21 @@
   },
   "games": [
     {
+      "id": "g1797780986124",
+      "name": "Deadpool",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 10,
+      "rating": 5,
+      "genre": "Action, Adventure, Fighting",
+      "cover": "https://ankergames.net/uploads/poster/10-2024/JehNAZcGqo.webp",
+      "notes": "",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ]
+    },
+    {
       "id": "steam-4656000",
       "name": "BOMBANANA!",
       "status": "completed",
@@ -1645,5 +1660,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-20T15:21:12.191Z"
+  "updatedAt": "2026-12-20T15:36:28.818Z"
 }
