@@ -233,12 +233,12 @@
       "name": "RV There Yet?",
       "status": "completed",
       "platform": "PC",
-      "hours": 5,
+      "hours": 12,
       "rating": 5,
       "genre": "Action / Adventure / Indie",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/3949040/library_600x900.jpg",
       "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3949040/cae24b4ed7f4531be51f0d63f785b7d253f92dc3/header.jpg?t=1789134289",
-      "notes": "",
+      "notes": "Had a lot of fun playing it with Winter, Faith, Dee and Valk",
       "desc": "A co-op adventure about driving your Recreational Vehicle home.",
       "colors": [
         "#527f78",
@@ -1680,5 +1680,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-25T14:00:37.957Z"
+  "updatedAt": "2026-12-25T14:04:10.338Z"
 }
