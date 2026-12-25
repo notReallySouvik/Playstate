@@ -1527,9 +1527,9 @@
     {
       "id": "steam-2322010",
       "name": "God of War Ragnarök",
-      "status": "next",
+      "status": "playing",
       "platform": "PC",
-      "hours": 0,
+      "hours": 1,
       "rating": "",
       "genre": "Action / Adventure / RPG",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2322010/library_600x900.jpg",
@@ -1680,5 +1680,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-25T14:04:50.551Z"
+  "updatedAt": "2026-12-25T14:10:49.326Z"
 }
