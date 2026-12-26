@@ -6,6 +6,29 @@
   },
   "games": [
     {
+      "id": "steam-1252330",
+      "name": "DEATHLOOP",
+      "status": "completed",
+      "platform": "PC",
+      "hours": 0,
+      "rating": "",
+      "genre": "Action",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1252330/library_600x900.jpg",
+      "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1252330/header.jpg?t=1750785409",
+      "notes": "",
+      "desc": "DEATHLOOP is a next-gen FPS from Arkane Lyon, the award-winning studio behind Dishonored. In DEATHLOOP, two rival assassins are trapped in a mysterious timeloop on the island of Blackreef, doomed to repeat the same day for eternity.",
+      "colors": [
+        "#527f78",
+        "#1b2730"
+      ],
+      "steamAppId": "1252330",
+      "steamStoreUrl": "https://store.steampowered.com/app/1252330/",
+      "steamReviewLabel": "Mostly Positive",
+      "steamReviewCount": 30661,
+      "steamPositivePct": 76,
+      "metacriticScore": 87
+    },
+    {
       "id": "g1797781284105",
       "name": "X-Men Origins: Wolverine",
       "status": "completed",
@@ -1680,5 +1703,5 @@
       "metacriticScore": 79
     }
   ],
-  "updatedAt": "2026-12-26T08:49:01.897Z"
+  "updatedAt": "2026-12-26T08:49:03.684Z"
 }
